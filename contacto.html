@@ -8,7 +8,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Contacto | desedit</title>
-<meta name="description" content="Contacta con desedit y solicita tu presupuesto de auditoría de ciberseguridad, cumplimiento normativo o formación.">
+<meta name="description" content="Cuéntanos qué quieres hacer con inteligencia artificial y te enviamos una propuesta con precio cerrado, sin compromiso.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -1426,81 +1426,111 @@
     .hero h1 { font-size: 25px; }
     .sp-tabs a { padding: 13px 9px 11px; font-size: 13px; }
   }
-.lang-switch{display:inline-flex;align-items:center;gap:4px;margin-left:10px;font:600 12px/1 Inter,system-ui,sans-serif;letter-spacing:.06em}.lang-switch a{color:#8ea0c4;text-decoration:none;padding:7px 9px;border:1px solid rgba(91,139,255,.3);border-radius:8px;transition:color .2s,border-color .2s}.lang-switch a:hover{color:#fff;border-color:#5b8bff}.lang-switch a[aria-current="true"]{color:#fff;background:rgba(91,139,255,.18);border-color:#5b8bff}</style>
+</style>
+<style>
+  /* Ajustes de la nueva oferta de IA */
+  #menu-chat .nav-dropdown, #menu-mant .nav-dropdown, #menu-costes .nav-dropdown { left: auto; right: -14px; }
+  .nav-links { column-gap: 20px; }
+  .sp-foot-grid { grid-template-columns: 1.3fr repeat(6, 1fr); gap: 22px; }
+  @media (max-width: 1000px) { .sp-foot-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 900px) { #menu-chat .nav-dropdown, #menu-mant .nav-dropdown, #menu-costes .nav-dropdown { left: auto; right: auto; } }
+  @media (max-width: 700px) { .sp-foot-grid { grid-template-columns: 1fr; } }
+</style>
 </head>
 <body class="sp-body">
 
 <header>
   <div class="header-inner">
-    <a class="hdr-logo" href="index.html" aria-label="desedit, inicio"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><clipPath id="lc1"><rect width="48" height="48" rx="12"/></clipPath></defs><image href="img/desedit-logo.jpg" xlink:href="img/desedit-logo.jpg" x="0" y="0" width="48" height="48" preserveAspectRatio="xMidYMid slice" clip-path="url(#lc1)"/></svg><span>desed<b>it</b></span></a>
+    <a class="hdr-logo" href="index.html" aria-label="desedit, inicio"><svg viewBox="0 0 48 48" aria-hidden="true">
+          <defs><linearGradient id="sgradH" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b8bff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+          <rect width="48" height="48" rx="12" fill="url(#sgradH)"/>
+          <path d="M33 14H16v10h16v10H15" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="miter"/>
+          <circle cx="34.5" cy="14" r="3" fill="#fff"/>
+          <circle cx="13.5" cy="34" r="3" fill="#fff"/>
+        </svg><span>desed<b>it</b></span></a>
     <nav class="nav-links" id="navLinks" aria-label="Principal">
-      <div class="nav-item" id="cybersecurity-menu">
-        <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="cybersecurity-dropdown">
-          Auditorías técnicas
+      <div class="nav-item" id="menu-impl">
+        <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="dd-impl">
+          Implantación
           <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
         </button>
-        <div class="nav-dropdown" id="cybersecurity-dropdown" role="menu">
-          <a href="pentesting.html" role="menuitem">Revisión según buenas prácticas</a>
-          <a href="analisis-vulnerabilidades.html" role="menuitem">Análisis de vulnerabilidades</a>
-          <a href="auditoria-aplicaciones-web.html" role="menuitem">Auditoría de aplicaciones web</a>
-          <a href="auditoria-redes-fw-wifi.html" role="menuitem">Auditoría de redes locales, FW y Wi-Fi</a>
-          <a href="auditoria-codigo-fuente.html" role="menuitem">Auditoría de código fuente</a>
-          <a href="hardening-sistemas.html" role="menuitem">Hardening de sistemas</a>
-          <a href="ingenieria-social-phishing.html" role="menuitem">Ingeniería social y phishing</a>
+        <div class="nav-dropdown" id="dd-impl" role="menu">
+          <a href="ia-nube-empresa.html" role="menuitem">Copilot, Gemini y Claude para empresa</a>
+          <a href="servidor-ia-local.html" role="menuitem">Servidores y datacenter de IA local</a>
+          <a href="modelos-llm-locales.html" role="menuitem">LLM y modelos de IA locales</a>
         </div>
       </div>
-      <div class="nav-item" id="compliance-menu">
-        <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="compliance-dropdown">
-          Cumplimiento normativo
+      <div class="nav-item" id="menu-integr">
+        <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="dd-integr">
+          Integraciones
           <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
         </button>
-        <div class="nav-dropdown" id="compliance-dropdown" role="menu">
-          <a href="certificacion-iso-27001.html" role="menuitem">Certificación ISO 27001</a>
-          <a href="adecuacion-nis2.html" role="menuitem">Adecuación a NIS2</a>
-          <a href="ens-adecuacion.html" role="menuitem">ENS y adecuación de sistemas</a>
-          <a href="rgpd-proteccion-datos.html" role="menuitem">RGPD y protección de datos</a>
-          <a href="preparacion-certificaciones.html" role="menuitem">Preparación de certificaciones</a>
+        <div class="nav-dropdown" id="dd-integr" role="menu">
+          <a href="ia-microsoft-365.html" role="menuitem">IA con Microsoft 365, SharePoint y Teams</a>
+          <a href="ia-google-workspace.html" role="menuitem">IA con Google Workspace</a>
+          <a href="ia-erp-bases-datos.html" role="menuitem">IA conectada a tu ERP y bases de datos</a>
+          <a href="conectores-mcp.html" role="menuitem">Conectores MCP</a>
         </div>
       </div>
-      <div class="nav-item" id="risk-menu">
-        <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="risk-dropdown">
-          Riesgos y respuesta
+      <div class="nav-item" id="menu-agentes">
+        <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="dd-agentes">
+          Agentes y automatización
           <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
         </button>
-        <div class="nav-dropdown" id="risk-dropdown" role="menu">
-          <a href="analisis-gestion-riesgos.html" role="menuitem">Análisis y gestión de riesgos</a>
-          <a href="planes-contingencia-bcp-drp.html" role="menuitem">Planes de contingencia (BCP/DRP)</a>
-          <a href="respuesta-incidentes.html" role="menuitem">Respuesta a incidentes</a>
-          <a href="analisis-forense.html" role="menuitem">Análisis forense digital</a>
+        <div class="nav-dropdown" id="dd-agentes" role="menu">
+          <a href="agentes-ia.html" role="menuitem">Agentes de IA</a>
+          <a href="orquestacion-multiagente.html" role="menuitem">Orquestación y correlación de agentes</a>
+          <a href="automatizacion-procesos.html" role="menuitem">Mejora y automatización de procesos</a>
+          <a href="automatizacion-it.html" role="menuitem">Automatización del departamento IT</a>
         </div>
       </div>
-      <div class="nav-item" id="development-menu">
-        <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="development-dropdown">
-          Formación y concienciación
+      <div class="nav-item" id="menu-chat">
+        <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="dd-chat">
+          Chatbots
           <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
         </button>
-        <div class="nav-dropdown" id="development-dropdown" role="menu">
-          <a href="formacion-ciberseguridad.html" role="menuitem">Formación en ciberseguridad</a>
-          <a href="simulacros-phishing.html" role="menuitem">Simulacros de phishing</a>
-          <a href="concienciacion-direccion.html" role="menuitem">Concienciación para dirección</a>
-          <a href="buenas-practicas-empleados.html" role="menuitem">Buenas prácticas para empleados</a>
+        <div class="nav-dropdown" id="dd-chat" role="menu">
+          <a href="chatbot-privado-empresa.html" role="menuitem">Chatbot privado para empresa</a>
+          <a href="chatbot-documentacion-tecnica.html" role="menuitem">Chatbot de documentación técnica</a>
+        </div>
+      </div>
+      <div class="nav-item" id="menu-mant">
+        <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="dd-mant">
+          Mantenimiento
+          <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="nav-dropdown" id="dd-mant" role="menu">
+          <a href="mantenimiento-ia.html" role="menuitem">Mantenimiento y soporte de IA</a>
+          <a href="monitorizacion-errores-ia.html" role="menuitem">Monitorización y control de errores</a>
+          <a href="actualizacion-modelos.html" role="menuitem">Actualización de modelos y sistemas</a>
+        </div>
+      </div>
+      <div class="nav-item" id="menu-costes">
+        <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="dd-costes">
+          Costes
+          <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="nav-dropdown" id="dd-costes" role="menu">
+          <a href="presupuesto-ia.html" role="menuitem">Presupuesto de IA</a>
+          <a href="control-costes-licencias.html" role="menuitem">Control de costes de licencias de IA</a>
+          <a href="seleccion-modelos-eficientes.html" role="menuitem">Selección de modelos eficientes y de menor coste</a>
         </div>
       </div>
     </nav>
-    <a class="nav-cta" href="contacto.html" aria-current="page">Contacto</a><nav class="lang-switch" aria-label="Language"><a href="contacto.html" lang="es" aria-current="true">ES</a><a href="en/contacto.html" lang="en" aria-current="false">EN</a></nav>
+    <a class="nav-cta" href="contacto.html">Pide presupuesto</a>
     <button class="nav-burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
   </div>
 </header>
 
 <main>
-  <section class="sp-hero ct-hero" data-bg="net">
+  <section class="sp-hero ct-hero" data-bg="neural">
     <div class="sp-bg" aria-hidden="true"><canvas id="spCanvas"></canvas></div>
     <div class="wrap">
       <nav class="sp-crumbs" aria-label="Ruta de navegación"><a href="index.html">Inicio</a><i>/</i><span aria-current="page">Contacto</span></nav>
       <div class="sp-eyebrow">Contacto</div>
-      <h1>Hablemos de la seguridad de tu empresa</h1>
-      <p class="sp-lead">Cuéntanos qué necesitas y te preparamos una propuesta sin compromiso. Detectamos tus riesgos y te acompañamos en todo el proceso.</p>
-      <ul class="sp-tags"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Propuesta sin compromiso</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Trato confidencial</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Un único interlocutor</li></ul>
+      <h1>Cuéntanos qué quieres hacer con IA</h1>
+      <p class="sp-lead">Te preparamos una propuesta con precio cerrado y sin compromiso: qué opción te conviene (Microsoft 365, Google Workspace, nube o local), cuánto cuesta y en cuánto tiempo lo amortizas.</p>
+      <ul class="sp-tags"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Propuesta sin compromiso</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Precio cerrado</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Pensado para pymes</li></ul>
     </div>
   </section>
 
@@ -1516,7 +1546,7 @@
           <div class="ct-field"><label for="f-tel">Teléfono <i>(opcional)</i></label><input id="f-tel" name="telefono" type="tel" inputmode="tel" autocomplete="tel" maxlength="20"><div class="ct-err">Revisa el número de teléfono.</div></div>
           <div class="ct-field"><label for="f-cargo">Cargo <i>(opcional)</i></label><input id="f-cargo" name="cargo" autocomplete="organization-title" maxlength="60"></div>
           <div class="ct-field"><label for="f-servicio">Servicio de interés *</label>
-            <select id="f-servicio" name="servicio" required><option value="">Selecciona un servicio</option><optgroup label="Auditorías técnicas"><option value="pentesting">Revisión según buenas prácticas</option><option value="analisis-vulnerabilidades">Análisis de vulnerabilidades</option><option value="auditoria-aplicaciones-web">Auditoría de aplicaciones web</option><option value="auditoria-redes-fw-wifi">Auditoría de redes locales, FW y Wi-Fi</option><option value="auditoria-codigo-fuente">Auditoría de código fuente</option><option value="hardening-sistemas">Hardening de sistemas</option><option value="ingenieria-social-phishing">Ingeniería social y phishing</option></optgroup><optgroup label="Cumplimiento normativo"><option value="certificacion-iso-27001">Certificación ISO 27001</option><option value="adecuacion-nis2">Adecuación a NIS2</option><option value="ens-adecuacion">ENS y adecuación de sistemas</option><option value="rgpd-proteccion-datos">RGPD y protección de datos</option><option value="preparacion-certificaciones">Preparación de certificaciones</option></optgroup><optgroup label="Riesgos y respuesta"><option value="analisis-gestion-riesgos">Análisis y gestión de riesgos</option><option value="planes-contingencia-bcp-drp">Planes de contingencia (BCP/DRP)</option><option value="respuesta-incidentes">Respuesta a incidentes</option><option value="analisis-forense">Análisis forense digital</option></optgroup><optgroup label="Formación y concienciación"><option value="formacion-ciberseguridad">Formación en ciberseguridad</option><option value="simulacros-phishing">Simulacros de phishing</option><option value="concienciacion-direccion">Concienciación para dirección</option><option value="buenas-practicas-empleados">Buenas prácticas para empleados</option></optgroup><optgroup label="Otros"><option value="otro">No lo tengo claro / otro</option></optgroup></select>
+            <select id="f-servicio" name="servicio" required><option value="">Selecciona un servicio</option><optgroup label="Implantación"><option value="ia-nube-empresa">Copilot, Gemini y Claude para empresa</option><option value="servidor-ia-local">Servidores y datacenter de IA local</option><option value="modelos-llm-locales">LLM y modelos de IA locales</option></optgroup><optgroup label="Integraciones"><option value="ia-microsoft-365">IA con Microsoft 365, SharePoint y Teams</option><option value="ia-google-workspace">IA con Google Workspace</option><option value="ia-erp-bases-datos">IA conectada a tu ERP y bases de datos</option><option value="conectores-mcp">Conectores MCP</option></optgroup><optgroup label="Agentes y automatización"><option value="agentes-ia">Agentes de IA</option><option value="orquestacion-multiagente">Orquestación y correlación de agentes</option><option value="automatizacion-procesos">Mejora y automatización de procesos</option><option value="automatizacion-it">Automatización del departamento IT</option></optgroup><optgroup label="Chatbots"><option value="chatbot-privado-empresa">Chatbot privado para empresa</option><option value="chatbot-documentacion-tecnica">Chatbot de documentación técnica</option></optgroup><optgroup label="Mantenimiento"><option value="mantenimiento-ia">Mantenimiento y soporte de IA</option><option value="monitorizacion-errores-ia">Monitorización y control de errores</option><option value="actualizacion-modelos">Actualización de modelos y sistemas</option></optgroup><optgroup label="Costes"><option value="presupuesto-ia">Presupuesto de IA</option><option value="control-costes-licencias">Control de costes de licencias de IA</option><option value="seleccion-modelos-eficientes">Selección de modelos eficientes y de menor coste</option></optgroup><optgroup label="Otros"><option value="otro">No lo tengo claro / otro</option></optgroup></select>
             <div class="ct-err">Elige un servicio (o «No lo tengo claro»).</div></div>
           <div class="ct-field ct-full"><label>Tamaño de la empresa</label>
             <div class="ct-chips" role="radiogroup" aria-label="Tamaño de la empresa">
@@ -1525,8 +1555,8 @@
               <label><input type="radio" name="tamano" value="51-250 empleados"><span>51–250</span></label>
               <label><input type="radio" name="tamano" value="Más de 250 empleados"><span>+250</span></label>
             </div></div>
-          <div class="ct-field ct-full"><label for="f-msg">¿En qué podemos ayudarte? * <span class="ct-count" id="ctCount">0 / 1200</span></label><textarea id="f-msg" name="mensaje" required maxlength="1200" placeholder="Cuéntanos brevemente tu situación, tus plazos o cualquier requisito (cliente, normativa, auditoría…)."></textarea><div class="ct-err">Cuéntanos brevemente qué necesitas.</div></div>
-          <label class="ct-urgent ct-full"><input type="checkbox" name="urgente" id="f-urg"><div><b>Estoy sufriendo un incidente de seguridad ahora</b><span>Marcaremos tu solicitud como urgente.</span></div></label>
+          <div class="ct-field ct-full"><label for="f-msg">¿En qué podemos ayudarte? * <span class="ct-count" id="ctCount">0 / 1200</span></label><textarea id="f-msg" name="mensaje" required maxlength="1200" placeholder="Qué tareas quieres mejorar, qué herramientas usáis (Microsoft 365, Google Workspace, ERP…), cuántas personas lo usarían y si los datos pueden salir de la empresa."></textarea><div class="ct-err">Cuéntanos brevemente qué necesitas.</div></div>
+          <label class="ct-urgent ct-full"><input type="checkbox" name="urgente" id="f-urg"><div><b>Tengo una integración o un sistema de IA caído</b><span>Marcaremos tu solicitud como urgente.</span></div></label>
           <div class="ct-field ct-full"><label class="ct-consent"><input type="checkbox" id="f-ok" required><span>He leído y acepto que desedit trate mis datos para responder a esta solicitud, según la política de privacidad. *</span></label><div class="ct-err">Necesitamos tu consentimiento para poder responderte.</div></div>
           <input class="ct-hp" type="text" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
         </div>
@@ -1545,9 +1575,9 @@
       <div class="sp-card">
         <h3>Qué pasa después</h3>
         <ol class="ct-steps">
-          <li><b>Revisamos tu solicitud</b>Analizamos tu situación y lo que necesitas.</li>
+          <li><b>Revisamos tu solicitud</b>Vemos qué procesos, herramientas y datos están en juego.</li>
           <li><b>Te llamamos o escribimos</b>Aclaramos el alcance en una breve conversación.</li>
-          <li><b>Recibes la propuesta</b>Con alcance, plazos y presupuesto, sin compromiso.</li>
+          <li><b>Recibes la propuesta</b>Con las opciones que encajan contigo, plazos y precio cerrado.</li>
         </ol>
       </div>
       <div class="sp-card ct-info">
@@ -1556,8 +1586,8 @@
         <p>Toda la información que nos facilites se trata de forma confidencial.</p>
       </div>
       <div class="sp-card ct-alert">
-        <h3>¿Incidente en curso?</h3>
-        <p>No apagues ni reinstales los equipos afectados: desconéctalos de la red y escríbenos indicando «URGENTE» en el asunto.</p>
+        <h3>¿Algo ha dejado de funcionar?</h3>
+        <p>Si tienes mantenimiento con nosotros, escríbenos con «URGENTE» en el asunto e indica qué sistema falla y desde cuándo. Lo atendemos en el plazo de tu contrato.</p>
       </div>
     </aside>
   </div>
@@ -1566,13 +1596,18 @@
 <footer class="sp-foot" id="contacto">
   <div class="wrap">
     <div class="sp-foot-grid">
-      <div><a class="hdr-logo" href="index.html" aria-label="desedit, inicio"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><clipPath id="lc2"><rect width="48" height="48" rx="12"/></clipPath></defs><image href="img/desedit-logo.jpg" xlink:href="img/desedit-logo.jpg" x="0" y="0" width="48" height="48" preserveAspectRatio="xMidYMid slice" clip-path="url(#lc2)"/></svg><span>desed<b>it</b></span></a><p>Auditorías de ciberseguridad, cumplimiento normativo y respuesta a incidentes.</p><a class="mail" href="mailto:info@desedit.com">info@desedit.com</a></div>
-      <div><h4>Auditorías técnicas</h4><ul><li><a href="pentesting.html">Revisión según buenas prácticas</a></li><li><a href="analisis-vulnerabilidades.html">Análisis de vulnerabilidades</a></li><li><a href="auditoria-aplicaciones-web.html">Auditoría de aplicaciones web</a></li><li><a href="auditoria-redes-fw-wifi.html">Auditoría de redes locales, FW y Wi-Fi</a></li><li><a href="auditoria-codigo-fuente.html">Auditoría de código fuente</a></li><li><a href="hardening-sistemas.html">Hardening de sistemas</a></li><li><a href="ingenieria-social-phishing.html">Ingeniería social y phishing</a></li></ul></div><div><h4>Cumplimiento normativo</h4><ul><li><a href="certificacion-iso-27001.html">Certificación ISO 27001</a></li><li><a href="adecuacion-nis2.html">Adecuación a NIS2</a></li><li><a href="ens-adecuacion.html">ENS y adecuación de sistemas</a></li><li><a href="rgpd-proteccion-datos.html">RGPD y protección de datos</a></li><li><a href="preparacion-certificaciones.html">Preparación de certificaciones</a></li></ul></div><div><h4>Riesgos y respuesta</h4><ul><li><a href="analisis-gestion-riesgos.html">Análisis y gestión de riesgos</a></li><li><a href="planes-contingencia-bcp-drp.html">Planes de contingencia (BCP/DRP)</a></li><li><a href="respuesta-incidentes.html">Respuesta a incidentes</a></li><li><a href="analisis-forense.html">Análisis forense digital</a></li></ul></div><div><h4>Formación y concienciación</h4><ul><li><a href="formacion-ciberseguridad.html">Formación en ciberseguridad</a></li><li><a href="simulacros-phishing.html">Simulacros de phishing</a></li><li><a href="concienciacion-direccion.html">Concienciación para dirección</a></li><li><a href="buenas-practicas-empleados.html">Buenas prácticas para empleados</a></li></ul></div>
+      <div><a class="hdr-logo" href="index.html" aria-label="desedit, inicio"><svg viewBox="0 0 48 48" aria-hidden="true">
+          <defs><linearGradient id="sgradF" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b8bff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+          <rect width="48" height="48" rx="12" fill="url(#sgradF)"/>
+          <path d="M33 14H16v10h16v10H15" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="miter"/>
+          <circle cx="34.5" cy="14" r="3" fill="#fff"/>
+          <circle cx="13.5" cy="34" r="3" fill="#fff"/>
+        </svg><span>desed<b>it</b></span></a><p>Implantación, integración y mantenimiento de inteligencia artificial para pymes: Microsoft 365, Google Workspace, nube y local.</p><a class="mail" href="mailto:info@desedit.com">info@desedit.com</a></div>
+      <div><h4>Implantación</h4><ul><li><a href="ia-nube-empresa.html">Copilot, Gemini y Claude para empresa</a></li><li><a href="servidor-ia-local.html">Servidores y datacenter de IA local</a></li><li><a href="modelos-llm-locales.html">LLM y modelos de IA locales</a></li></ul></div><div><h4>Integraciones</h4><ul><li><a href="ia-microsoft-365.html">IA con Microsoft 365, SharePoint y Teams</a></li><li><a href="ia-google-workspace.html">IA con Google Workspace</a></li><li><a href="ia-erp-bases-datos.html">IA conectada a tu ERP y bases de datos</a></li><li><a href="conectores-mcp.html">Conectores MCP</a></li></ul></div><div><h4>Agentes y automatización</h4><ul><li><a href="agentes-ia.html">Agentes de IA</a></li><li><a href="orquestacion-multiagente.html">Orquestación y correlación de agentes</a></li><li><a href="automatizacion-procesos.html">Mejora y automatización de procesos</a></li><li><a href="automatizacion-it.html">Automatización del departamento IT</a></li></ul></div><div><h4>Chatbots</h4><ul><li><a href="chatbot-privado-empresa.html">Chatbot privado para empresa</a></li><li><a href="chatbot-documentacion-tecnica.html">Chatbot de documentación técnica</a></li></ul></div><div><h4>Mantenimiento</h4><ul><li><a href="mantenimiento-ia.html">Mantenimiento y soporte de IA</a></li><li><a href="monitorizacion-errores-ia.html">Monitorización y control de errores</a></li><li><a href="actualizacion-modelos.html">Actualización de modelos y sistemas</a></li></ul></div><div><h4>Costes</h4><ul><li><a href="presupuesto-ia.html">Presupuesto de IA</a></li><li><a href="control-costes-licencias.html">Control de costes de licencias de IA</a></li><li><a href="seleccion-modelos-eficientes.html">Selección de modelos eficientes y de menor coste</a></li></ul></div>
     </div>
-    <div class="sp-foot-bar"><span>desedit — Auditorías de ciberseguridad</span><span><a href="contacto.html">Contacto</a> · <a href="index.html">Volver al inicio</a></span></div>
+    <div class="sp-foot-bar"><span>desedit — IA para pymes: en la nube, local o híbrida</span><span><a href="contacto.html">Contacto</a> · <a href="index.html">Volver al inicio</a></span></div>
   </div>
 </footer>
-
 <script>
   (function () {
     var menus = Array.prototype.slice.call(document.querySelectorAll('.nav-item'));
@@ -1647,191 +1682,7 @@
   window.addEventListener('scroll', upd, { passive: true }); upd();
 })();
 </script>
-<script>
-function initNet(hero, bg, cv, video, maxNodes) {
-  var ctx = cv.getContext('2d');
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var running = true, visible = true, frame = 0, t0 = performance.now();
-  var W = 0, H = 0, nodes = [], edges = [], packets = [], rings = [], cols = [];
-  var mouse = { x: -999, y: -999 };
-  var dark = true, ACC = '91,139,255';
-  var OK = '52,211,153', BAD = '255,93,93';
-
-  if (video) {
-    video.addEventListener('canplay', function () {
-      if (reduce) video.pause();
-      bg.classList.add('has-video'); running = false;
-    });
-  }
-
-  function theme() {
-    var v = getComputedStyle(document.documentElement).getPropertyValue('--bg').trim().toLowerCase();
-    dark = (v !== '#ffffff' && v !== '#fff');
-    ACC = dark ? '91,139,255' : '37,84,232';
-  }
-  function rnd(a, b) { return a + Math.random() * (b - a); }
-  function ip() { return '10.0.' + Math.floor(rnd(0, 32)) + '.' + Math.floor(rnd(2, 250)); }
-
-  function build() {
-    var r = cv.getBoundingClientRect(), d = Math.min(window.devicePixelRatio || 1, 2);
-    W = r.width; H = r.height; cv.width = W * d; cv.height = H * d;
-    ctx.setTransform(d, 0, 0, d, 0, 0);
-
-    var n = Math.max(28, Math.min(maxNodes || 120, Math.round(W * H / 11000)));
-    nodes = [];
-    for (var i = 0; i < n; i++) {
-      var q = Math.random(), type = q < .10 ? 'server' : q < .18 ? 'shield' : 'device';
-      nodes.push({
-        hx: rnd(10, W - 10), hy: rnd(10, H - 10), x: 0, y: 0,
-        ax: rnd(.2, .6), ay: rnd(.2, .6), ph: rnd(0, 6.28), amp: rnd(3, 9),
-        type: type, vuln: Math.random() < .10, flash: 0, label: ip(),
-        showLabel: type !== 'device' || Math.random() < .12, timer: rnd(6, 20)
-      });
-    }
-    edges = [];
-    var seen = {};
-    for (i = 0; i < n; i++) {
-      var ds = [];
-      for (var j = 0; j < n; j++) if (j !== i) {
-        var dx = nodes[i].hx - nodes[j].hx, dy = nodes[i].hy - nodes[j].hy;
-        ds.push({ j: j, d: dx * dx + dy * dy });
-      }
-      ds.sort(function (a, b) { return a.d - b.d; });
-      var k = nodes[i].type === 'device' ? 2 : 4;
-      for (var m = 0; m < k; m++) {
-        var o = ds[m]; if (!o || o.d > 190 * 190) continue;
-        var key = Math.min(i, o.j) + '-' + Math.max(i, o.j);
-        if (!seen[key]) { seen[key] = 1; edges.push([i, o.j]); }
-      }
-    }
-    packets = [];
-    var np = Math.min(40, Math.round(edges.length / 3));
-    for (i = 0; i < np; i++) packets.push({ e: Math.floor(Math.random() * edges.length), t: Math.random(), sp: rnd(.004, .012), dir: Math.random() < .5 ? 1 : -1 });
-
-    cols = [];
-    for (var x = 8; x < W; x += 30) cols.push({ x: x, y: rnd(-H, H), sp: rnd(.4, 1.3), len: Math.floor(rnd(5, 11)) });
-  }
-
-  function pos(time) {
-    for (var i = 0; i < nodes.length; i++) {
-      var n = nodes[i];
-      n.x = n.hx + Math.sin(time * n.ax + n.ph) * n.amp;
-      n.y = n.hy + Math.cos(time * n.ay + n.ph) * n.amp;
-    }
-  }
-
-  function hex(x, y, r) {
-    ctx.beginPath();
-    for (var i = 0; i < 6; i++) {
-      var a = Math.PI / 3 * i + Math.PI / 6;
-      ctx[i ? 'lineTo' : 'moveTo'](x + Math.cos(a) * r, y + Math.sin(a) * r);
-    }
-    ctx.closePath();
-  }
-
-  function draw(now) {
-    var time = reduce ? 4 : (now - t0) / 1000;
-    if (frame++ % 45 === 0) theme();
-    ctx.clearRect(0, 0, W, H);
-    pos(time);
-
-    /* lluvia hexadecimal muy tenue */
-    ctx.font = '11px "Courier New", monospace';
-    ctx.textBaseline = 'top';
-    var chars = '01ABCDEF';
-    for (var c = 0; c < cols.length; c++) {
-      var col = cols[c];
-      if (!reduce) { col.y += col.sp; if (col.y - col.len * 13 > H) { col.y = -20; col.sp = rnd(.4, 1.3); } }
-      for (var k = 0; k < col.len; k++) {
-        var a = (1 - k / col.len) * (dark ? .16 : .10);
-        ctx.fillStyle = 'rgba(' + ACC + ',' + a + ')';
-        ctx.fillText(chars[(c * 7 + k * 3 + Math.floor(col.y / 13)) % chars.length], col.x, col.y - k * 13);
-      }
-    }
-
-    /* enlaces */
-    ctx.lineWidth = 1;
-    for (var e = 0; e < edges.length; e++) {
-      var A = nodes[edges[e][0]], B = nodes[edges[e][1]];
-      ctx.strokeStyle = 'rgba(' + ACC + ',' + (dark ? .30 : .26) + ')';
-      ctx.beginPath(); ctx.moveTo(A.x, A.y); ctx.lineTo(B.x, B.y); ctx.stroke();
-    }
-
-    /* paquetes de datos con estela */
-    for (var p = 0; p < packets.length; p++) {
-      var pk = packets[p], ed = edges[pk.e]; if (!ed) continue;
-      if (!reduce) pk.t += pk.sp;
-      if (pk.t > 1) { pk.t = 0; pk.e = Math.floor(Math.random() * edges.length); pk.dir = Math.random() < .5 ? 1 : -1; continue; }
-      var P = nodes[ed[pk.dir > 0 ? 0 : 1]], Q = nodes[ed[pk.dir > 0 ? 1 : 0]];
-      var px = P.x + (Q.x - P.x) * pk.t, py = P.y + (Q.y - P.y) * pk.t;
-      var t2 = Math.max(0, pk.t - .12), tx = P.x + (Q.x - P.x) * t2, ty = P.y + (Q.y - P.y) * t2;
-      var lg = ctx.createLinearGradient(tx, ty, px, py);
-      lg.addColorStop(0, 'rgba(' + ACC + ',0)'); lg.addColorStop(1, 'rgba(' + ACC + ',.95)');
-      ctx.strokeStyle = lg; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(tx, ty); ctx.lineTo(px, py); ctx.stroke();
-      ctx.fillStyle = dark ? '#cfe0ff' : '#173aad'; ctx.beginPath(); ctx.arc(px, py, 2, 0, 6.283); ctx.fill();
-    }
-
-    /* enlaces al cursor */
-    if (mouse.x > -500) {
-      for (var i = 0; i < nodes.length; i++) {
-        var dx = nodes[i].x - mouse.x, dy = nodes[i].y - mouse.y, dd = Math.sqrt(dx * dx + dy * dy);
-        if (dd < 170) {
-          ctx.strokeStyle = 'rgba(' + ACC + ',' + (.6 * (1 - dd / 170)) + ')';
-          ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(mouse.x, mouse.y); ctx.lineTo(nodes[i].x, nodes[i].y); ctx.stroke();
-        }
-      }
-    }
-
-    /* nodos */
-    ctx.font = '10px "Courier New", monospace'; ctx.textBaseline = 'middle';
-    for (i = 0; i < nodes.length; i++) {
-      var n = nodes[i];
-      if (!reduce) {
-        n.timer -= 1 / 60;
-        if (n.timer < 0) {
-          if (n.vuln) { n.vuln = false; n.flash = 1; n.timer = rnd(10, 25); }
-          else { n.vuln = Math.random() < .5; n.timer = rnd(8, 22); }
-        }
-        if (n.flash > 0) n.flash -= .006;
-      }
-      var col2 = n.vuln ? BAD : ACC, size = n.type === 'device' ? 3.2 : 7;
-      var glow = ctx.createRadialGradient(n.x, n.y, 0, n.x, n.y, size * 3.2);
-      glow.addColorStop(0, 'rgba(' + (n.flash > 0 ? OK : col2) + ',' + (n.type === 'device' ? .35 : .5) + ')');
-      glow.addColorStop(1, 'rgba(' + col2 + ',0)');
-      ctx.fillStyle = glow; ctx.beginPath(); ctx.arc(n.x, n.y, size * 3.2, 0, 6.283); ctx.fill();
-
-      ctx.lineWidth = 1.4;
-      ctx.strokeStyle = 'rgba(' + (n.flash > 0 ? OK : col2) + ',.95)';
-      ctx.fillStyle = dark ? 'rgba(10,15,28,.85)' : 'rgba(255,255,255,.9)';
-      if (n.type === 'server') {
-        ctx.beginPath(); ctx.rect(n.x - 6, n.y - 6, 12, 12); ctx.fill(); ctx.stroke();
-        ctx.beginPath(); ctx.moveTo(n.x - 3.5, n.y - 1.8); ctx.lineTo(n.x + 3.5, n.y - 1.8); ctx.moveTo(n.x - 3.5, n.y + 2); ctx.lineTo(n.x + 3.5, n.y + 2); ctx.stroke();
-      } else if (n.type === 'shield') {
-        hex(n.x, n.y, 8); ctx.fill(); ctx.stroke();
-        ctx.beginPath(); ctx.arc(n.x, n.y, 2, 0, 6.283); ctx.fillStyle = 'rgba(' + (n.flash > 0 ? OK : col2) + ',.95)'; ctx.fill();
-      } else {
-        ctx.beginPath(); ctx.arc(n.x, n.y, 3.2, 0, 6.283); ctx.fillStyle = 'rgba(' + (n.flash > 0 ? OK : col2) + ',.95)'; ctx.fill();
-      }
-      if (n.showLabel || n.vuln || n.flash > 0) {
-        var txt = n.label;
-        ctx.fillStyle = 'rgba(' + (n.vuln ? BAD : n.flash > 0 ? OK : ACC) + ',' + (n.vuln || n.flash > 0 ? .9 : .7) + ')';
-        ctx.fillText(txt, n.x + 12, n.y - 11);
-      }
-    }
-
-    if (running && visible && !reduce) requestAnimationFrame(draw);
-  }
-
-  function start() { if (running && visible && !reduce) requestAnimationFrame(draw); }
-  hero.addEventListener('mousemove', function (ev) { var r = cv.getBoundingClientRect(); mouse.x = ev.clientX - r.left; mouse.y = ev.clientY - r.top; });
-  hero.addEventListener('mouseleave', function () { mouse.x = mouse.y = -999; });
-  if ('IntersectionObserver' in window) {
-    new IntersectionObserver(function (en) { visible = en[0].isIntersecting; if (visible) start(); }).observe(hero);
-  }
-  theme(); build(); draw(performance.now()); start();
-  window.addEventListener('resize', function () { build(); if (reduce) draw(performance.now()); });
-}
-</script>
+<script src="js/fondos-ia.js"></script>
 <script>
 (function () {
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1854,167 +1705,9 @@ function initNet(hero, bg, cv, video, maxNodes) {
     items.forEach(function (el) { io.observe(el); });
   }
 
-  /* --- Fondos animados del hero, uno por área --- */
+  /* --- Fondo animado de IA del hero --- */
   var hero = document.querySelector('.sp-hero'), cv = document.getElementById('spCanvas');
-  if (!hero || !cv) return;
-  var kind = hero.getAttribute('data-bg');
-  if (kind === 'net') {
-    initNet(hero, cv.parentNode, cv, null, 110);
-    return;
-  }
-  var ctx = cv.getContext('2d'), W = 0, H = 0, visible = true, t = 0, dark = true;
-  var ACC = '91,139,255', CY = '34,211,238', BAD = '255,93,93', WARN = '251,191,36', OK = '52,211,153';
-  function theme() {
-    var v = getComputedStyle(document.documentElement).getPropertyValue('--bg').trim().toLowerCase();
-    dark = (v !== '#ffffff' && v !== '#fff'); ACC = dark ? '91,139,255' : '37,84,232'; CY = dark ? '34,211,238' : '8,145,178';
-  }
-  function rnd(a, b) { return a + Math.random() * (b - a); }
-  function size() {
-    var r = cv.getBoundingClientRect(), d = Math.min(window.devicePixelRatio || 1, 2);
-    W = r.width; H = r.height; cv.width = W * d; cv.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0);
-    if (scene.build) scene.build();
-  }
-
-  /* Cumplimiento: matriz de controles que se van verificando */
-  var matrix = {
-    cells: [], scan: 0,
-    build: function () {
-      this.cells = []; var g = 30, x0 = this.x0 = W > 1200 ? W / 2 + 40 : W * 0.30;
-      for (var y = 18; y < H - 10; y += g) for (var x = x0; x < W - 10; x += g) {
-        var r = Math.random();
-        this.cells.push({ x: x, y: y, p: r < .35 ? 1 : 0, tgt: r < .35 ? 1 : 0, gap: r > .93 ? 1 : 0, ph: rnd(0, 6.28) });
-      }
-      this.scan = 0;
-    },
-    draw: function () {
-      var c = this.cells, sy = this.scan, done = 0;
-      for (var i = 0; i < c.length; i++) {
-        var k = c[i], fx = Math.min(1, (k.x - this.x0) / (W * 0.3) + .15);
-        if (Math.abs(k.y - sy) < 2.5) {
-          if (k.gap) { if (Math.random() < .35) { k.gap = 0; k.tgt = 1; } }
-          else if (!k.tgt && Math.random() < .3) k.tgt = 1;
-          else if (k.tgt && Math.random() < .08) k.tgt = 0;
-          else if (!k.tgt && Math.random() < .05) k.gap = 1;
-        }
-        k.p += (k.tgt - k.p) * .06; if (k.tgt) done++;
-        var s = 12, a = .26 * fx;
-        ctx.lineWidth = 1;
-        if (k.gap) {
-          var pulse = .45 + .35 * Math.sin(t * 3 + k.ph);
-          ctx.strokeStyle = 'rgba(' + BAD + ',' + (pulse * fx) + ')'; ctx.strokeRect(k.x - s / 2, k.y - s / 2, s, s);
-          ctx.fillStyle = 'rgba(' + BAD + ',' + (pulse * .25 * fx) + ')'; ctx.fillRect(k.x - s / 2, k.y - s / 2, s, s);
-          continue;
-        }
-        ctx.strokeStyle = 'rgba(' + ACC + ',' + (a + k.p * .3 * fx) + ')'; ctx.strokeRect(k.x - s / 2, k.y - s / 2, s, s);
-        if (k.p > .05) {
-          ctx.fillStyle = 'rgba(' + ACC + ',' + (k.p * .22 * fx) + ')'; ctx.fillRect(k.x - s / 2, k.y - s / 2, s, s);
-          ctx.strokeStyle = 'rgba(' + CY + ',' + (k.p * .9 * fx) + ')'; ctx.lineWidth = 1.6;
-          ctx.beginPath(); ctx.moveTo(k.x - 3.2, k.y); ctx.lineTo(k.x - .8, k.y + 2.6); ctx.lineTo(k.x + 3.6, k.y - 2.6); ctx.stroke();
-        }
-      }
-      var gr = ctx.createLinearGradient(this.x0, 0, W, 0);
-      gr.addColorStop(0, 'rgba(' + CY + ',0)'); gr.addColorStop(.4, 'rgba(' + CY + ',.55)'); gr.addColorStop(1, 'rgba(' + CY + ',.15)');
-      ctx.fillStyle = gr; ctx.fillRect(this.x0, sy - 1, W - this.x0, 2);
-      var gl = ctx.createLinearGradient(0, sy - 40, 0, sy);
-      gl.addColorStop(0, 'rgba(' + CY + ',0)'); gl.addColorStop(1, 'rgba(' + CY + ',.07)');
-      ctx.fillStyle = gl; ctx.fillRect(this.x0, sy - 40, W - this.x0, 40);
-      if (W > 900) {
-        var pct = Math.round(done / Math.max(1, c.length) * 100);
-        ctx.font = '600 11px "Courier New", monospace'; ctx.textAlign = 'right';
-        ctx.fillStyle = 'rgba(' + CY + ',.8)'; ctx.fillText('CONTROLES VERIFICADOS  ' + pct + '%', W - 24, H - 22);
-        ctx.textAlign = 'left';
-      }
-      this.scan += H / 420; if (this.scan > H + 20) this.scan = -10;
-    }
-  };
-
-  /* Riesgos y respuesta: radar de amenazas */
-  var LABELS = ['RANSOMWARE', 'PHISHING', 'ACCESO ANÓMALO', 'EXFILTRACIÓN', 'FUERZA BRUTA', 'MALWARE'];
-  var radar = {
-    blips: [], a: 0,
-    build: function () {
-      this.cx = W > 700 ? Math.min(W * .78, W / 2 + 420) : W * .7; this.cy = H * .46; this.R = Math.min(W > 700 ? W * .42 : W * .8, H * .95, 440);
-      this.blips = []; for (var i = 0; i < 16; i++) this.blips.push(this.blip());
-    },
-    blip: function () {
-      var r = Math.random(), kind = r < .3 ? BAD : r < .5 ? WARN : ACC;
-      return { ang: rnd(0, 6.283), d: rnd(.15, .95), c: kind, life: 0, label: kind === BAD ? LABELS[Math.floor(rnd(0, LABELS.length))] : '' };
-    },
-    draw: function () {
-      var cx = this.cx, cy = this.cy, R = this.R, i;
-      ctx.lineWidth = 1;
-      for (i = 1; i <= 4; i++) { ctx.strokeStyle = 'rgba(' + ACC + ',' + (.16 + i * .04) + ')'; ctx.beginPath(); ctx.arc(cx, cy, R * i / 4, 0, 6.283); ctx.stroke(); }
-      ctx.strokeStyle = 'rgba(' + ACC + ',.2)'; ctx.beginPath();
-      ctx.moveTo(cx - R, cy); ctx.lineTo(cx + R, cy); ctx.moveTo(cx, cy - R); ctx.lineTo(cx, cy + R); ctx.stroke();
-      for (i = 0; i < 36; i++) { var ta = i * 6.283 / 36, l = i % 3 ? 5 : 10; ctx.beginPath(); ctx.moveTo(cx + Math.cos(ta) * R, cy + Math.sin(ta) * R); ctx.lineTo(cx + Math.cos(ta) * (R - l), cy + Math.sin(ta) * (R - l)); ctx.stroke(); }
-      var a = this.a, N = 28, span = 1.1;
-      for (i = 0; i < N; i++) {
-        var a1 = a - span * i / N, a2 = a - span * (i + 1) / N;
-        ctx.fillStyle = 'rgba(' + CY + ',' + (.24 * (1 - i / N)) + ')';
-        ctx.beginPath(); ctx.moveTo(cx, cy); ctx.arc(cx, cy, R, a2, a1); ctx.closePath(); ctx.fill();
-      }
-      ctx.strokeStyle = 'rgba(' + CY + ',.7)'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.cos(a) * R, cy + Math.sin(a) * R); ctx.stroke();
-      ctx.font = '10px "Courier New", monospace';
-      for (i = 0; i < this.blips.length; i++) {
-        var b = this.blips[i], diff = ((a - b.ang) % 6.283 + 6.283) % 6.283;
-        if (diff < .05) b.life = 1;
-        if (b.life <= 0) continue;
-        var x = cx + Math.cos(b.ang) * b.d * R, y = cy + Math.sin(b.ang) * b.d * R;
-        var g = ctx.createRadialGradient(x, y, 0, x, y, 14);
-        g.addColorStop(0, 'rgba(' + b.c + ',' + (.55 * b.life) + ')'); g.addColorStop(1, 'rgba(' + b.c + ',0)');
-        ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, 14, 0, 6.283); ctx.fill();
-        ctx.fillStyle = 'rgba(' + b.c + ',' + b.life + ')'; ctx.beginPath(); ctx.arc(x, y, 3, 0, 6.283); ctx.fill();
-        if (b.c === BAD) {
-          ctx.strokeStyle = 'rgba(' + BAD + ',' + (b.life * .7) + ')'; ctx.lineWidth = 1;
-          ctx.beginPath(); ctx.arc(x, y, 4 + (1 - b.life) * 22, 0, 6.283); ctx.stroke();
-          ctx.fillStyle = 'rgba(' + BAD + ',' + (b.life * .9) + ')'; var lw = ctx.measureText(b.label).width; ctx.fillText(b.label, x + 10 + lw > W - 8 ? x - 10 - lw : x + 10, y - 9);
-        }
-        b.life -= .0035;
-        if (b.life <= 0 && Math.random() < .5) this.blips[i] = this.blip();
-      }
-      this.a = (a + .012) % 6.283;
-    }
-  };
-
-  /* Formación: ondas de conocimiento con partículas que avanzan */
-  var waves = {
-    lines: [],
-    build: function () {
-      this.lines = []; var n = 7;
-      for (var i = 0; i < n; i++) this.lines.push({ base: H * (.22 + i * .1), amp: rnd(14, 34), k: rnd(.004, .009), sp: rnd(.35, .8), ph: rnd(0, 6.28), dots: [rnd(0, 1), rnd(0, 1)], col: i % 2 ? CY : ACC });
-    },
-    y: function (l, x) { return l.base + Math.sin(x * l.k + t * l.sp + l.ph) * l.amp + Math.sin(x * l.k * 2.3 + t * l.sp * .6) * l.amp * .35; },
-    draw: function () {
-      var x0 = W > 1200 ? W / 2 - 40 : W * .25;
-      for (var i = 0; i < this.lines.length; i++) {
-        var l = this.lines[i];
-        var gr = ctx.createLinearGradient(x0, 0, W, 0);
-        gr.addColorStop(0, 'rgba(' + l.col + ',0)'); gr.addColorStop(.5, 'rgba(' + l.col + ',.32)'); gr.addColorStop(1, 'rgba(' + l.col + ',.12)');
-        ctx.strokeStyle = gr; ctx.lineWidth = 1.4; ctx.beginPath();
-        for (var x = x0; x <= W + 8; x += 8) { var y = this.y(l, x); x === x0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y); }
-        ctx.stroke();
-        for (var j = 0; j < l.dots.length; j++) {
-          l.dots[j] = (l.dots[j] + .0012 * l.sp) % 1;
-          var dx = x0 + l.dots[j] * (W - x0), dy = this.y(l, dx), fa = Math.min(1, l.dots[j] * 3);
-          var g = ctx.createRadialGradient(dx, dy, 0, dx, dy, 12);
-          g.addColorStop(0, 'rgba(' + l.col + ',' + (.6 * fa) + ')'); g.addColorStop(1, 'rgba(' + l.col + ',0)');
-          ctx.fillStyle = g; ctx.beginPath(); ctx.arc(dx, dy, 12, 0, 6.283); ctx.fill();
-          ctx.fillStyle = 'rgba(255,255,255,' + (.85 * fa) + ')'; ctx.beginPath(); ctx.arc(dx, dy, 2, 0, 6.283); ctx.fill();
-        }
-      }
-    }
-  };
-
-  var scene = kind === 'matrix' ? matrix : kind === 'radar' ? radar : waves;
-  function frame() {
-    ctx.clearRect(0, 0, W, H); scene.draw(); t += 1 / 60;
-    if (visible && !reduce) requestAnimationFrame(frame);
-  }
-  theme(); size();
-  if (reduce) { for (var w = 0; w < 120; w++) { ctx.clearRect(0, 0, W, H); scene.draw(); t += 1 / 60; } }
-  else frame();
-  if ('IntersectionObserver' in window) new IntersectionObserver(function (en) { var v = en[0].isIntersecting; if (v && !visible && !reduce) { visible = true; frame(); } visible = v; }).observe(hero);
-  window.addEventListener('resize', function () { size(); if (reduce) scene.draw(); });
+  if (hero && cv && window.AIBG) AIBG.start(hero.getAttribute('data-bg'), hero, cv);
 })();
 </script>
 <script>
@@ -2068,7 +1761,7 @@ function initNet(hero, bg, cv, video, maxNodes) {
       v('telefono') ? 'Teléfono: ' + v('telefono') : null,
       'Servicio: ' + srv,
       'Tamaño de la empresa: ' + size,
-      urg ? 'Incidente en curso: SÍ' : null, '',
+      urg ? 'Sistema caído: SÍ' : null, '',
       'Acepto el tratamiento de mis datos para responder a esta solicitud.'
     ].filter(function (x) { return x !== null; }).join('\n');
     mailto = 'mailto:' + TO + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(text);
@@ -2089,5 +1782,6 @@ function initNet(hero, bg, cv, video, maxNodes) {
   });
 })();
 </script>
+  <script src="js/chatbot.js" defer></script>
 </body>
 </html>

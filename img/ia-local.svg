@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Servidor de IA local"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c1530"/><stop offset="1" stop-color="#0a1128"/></linearGradient><linearGradient id="ln" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b8bff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><rect width="800" height="500" fill="url(#bg)"/>
+<g fill="none" stroke="#5b8bff" stroke-opacity=".35" stroke-width="2"><rect x="300" y="90" width="200" height="56" rx="6"/><rect x="300" y="158" width="200" height="56" rx="6"/><rect x="300" y="226" width="200" height="56" rx="6"/></g>
+<g fill="#22d3ee"><circle cx="322" cy="118" r="5"/><circle cx="322" cy="186" r="5" fill-opacity=".5"/><circle cx="322" cy="254" r="5"/></g>
+<g stroke="#5b8bff" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"><path d="M350 118h60M350 186h90M350 254h40"/></g>
+<rect x="430" y="236" width="52" height="36" rx="4" fill="none" stroke="url(#ln)" stroke-width="3"/>
+<g stroke="#22d3ee" stroke-width="2.5" stroke-linecap="round"><path d="M440 236v-8M456 236v-8M472 236v-8M440 272v8M456 272v8M472 272v8"/></g>
+<path d="M400 282v40M330 330h140" stroke="#5b8bff" stroke-opacity=".3" stroke-width="2"/>
+</svg>

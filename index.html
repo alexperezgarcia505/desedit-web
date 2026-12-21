@@ -6,7 +6,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>desedit — Ciberseguridad y cumplimiento, también de IA</title>
+<title>desedit — Implantación, integración y mantenimiento de IA para pymes</title>
+<meta name="description" content="Llevamos la IA a tu pyme: Microsoft 365 Copilot, Google Workspace con Gemini, Claude o modelos locales, conectada a tu ERP, con agentes, automatizaciones y mantenimiento. Presupuesto cerrado.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -373,13 +374,12 @@
     transform: translateY(-2px) rotate(-4deg);
     filter: drop-shadow(0 8px 24px rgba(91,139,255,.55));
   }
-  .hero-logo .logo-word {
-    display: inline-flex; align-items: baseline;
+  .hero-logo .logo-word { display: inline-flex; align-items: baseline; }
+  .hero-logo .logo-word b {
     font-weight: 600;
     background: linear-gradient(90deg, #5b8bff, #22d3ee);
     -webkit-background-clip: text; background-clip: text; color: transparent;
   }
-  .hero-logo .logo-word b { font-weight: 600; color: transparent; background: none; }
   @media (max-width: 640px) {
     .hero-logo { font-size: 32px; gap: 11px; }
     .hero-logo .logo-mark { width: 38px; height: 38px; }
@@ -1170,79 +1170,113 @@
     .hero h1 { font-size: 25px; }
     .sp-tabs a { padding: 13px 9px 11px; font-size: 13px; }
   }
-.lang-switch{display:inline-flex;align-items:center;gap:4px;margin-left:10px;font:600 12px/1 Inter,system-ui,sans-serif;letter-spacing:.06em}.lang-switch a{color:#8ea0c4;text-decoration:none;padding:7px 9px;border:1px solid rgba(91,139,255,.3);border-radius:8px;transition:color .2s,border-color .2s}.lang-switch a:hover{color:#fff;border-color:#5b8bff}.lang-switch a[aria-current="true"]{color:#fff;background:rgba(91,139,255,.18);border-color:#5b8bff}</style>
+</style>
+<style>
+  .service-card li a { color: inherit; text-decoration: none; transition: color .15s ease; }
+  .service-card li a:hover, .service-card li a:focus-visible { color: var(--accent); }
+  .svc-more { display: inline-block; margin-top: 18px; color: var(--accent); font-size: 14px; font-weight: 600; text-decoration: none; }
+  .svc-more:hover { text-decoration: underline; }
+  .s-k { background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); }
+  .rp-comp > div { grid-template-columns: 98px 1fr 38px; }
+  .sev.s-k { min-width: 64px; }
+  .rp-note { margin: 12px 0 0; font-size: 11px; color: var(--text-secondary); }
+  .case-card h3 { font-size: 19px; }
+  .case-card .case-how { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 14px; color: var(--text-primary); }
+  .opt-card .opt-fit { display: block; margin-top: 18px; font-size: 13.5px; color: var(--text-secondary); }
+  .opt-card .opt-fit b { color: var(--text-primary); }
+  .about-points { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 28px; }
+  .about-points h3 { font-size: 16px; margin-bottom: 6px; }
+  .about-points p { margin: 0; color: var(--text-secondary); font-size: 14.5px; }
+  @media (max-width: 760px) { .about-points { grid-template-columns: 1fr; } }
+  @media (max-width: 900px) { .service-grid > .service-card:nth-child(6):last-child { grid-column: auto; } }
+  .site-foot { background: #0a1128; color: rgba(255,255,255,.75); }
+  .site-foot .footer-inner { color: rgba(255,255,255,.75); }
+  .site-foot .footer-inner a { color: #7ba0ff; }
+</style>
+<style>
+  /* Ajustes de la nueva oferta de IA */
+  #menu-chat .nav-dropdown, #menu-mant .nav-dropdown, #menu-costes .nav-dropdown { left: auto; right: -14px; }
+  .nav-links { column-gap: 20px; }
+  .sp-foot-grid { grid-template-columns: 1.3fr repeat(6, 1fr); gap: 22px; }
+  @media (max-width: 1000px) { .sp-foot-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 900px) { #menu-chat .nav-dropdown, #menu-mant .nav-dropdown, #menu-costes .nav-dropdown { left: auto; right: auto; } }
+  @media (max-width: 700px) { .sp-foot-grid { grid-template-columns: 1fr; } }
+</style>
 </head>
 <body>
 
 <header>
   <div class="header-inner">
     <nav class="nav-links" id="navLinks" aria-label="Principal">
-      <div class="nav-item" id="ia-menu">
-        <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="ia-dropdown">
-          Inteligencia artificial
+      <div class="nav-item" id="menu-impl">
+        <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="dd-impl">
+          Implantación
           <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
         </button>
-        <div class="nav-dropdown" id="ia-dropdown" role="menu">
-          <a href="#servicios" role="menuitem">Evaluación de riesgo de IA</a>
-          <a href="#servicios" role="menuitem">Blue team de IA</a>
-          <a href="#marcos" role="menuitem">Marcos normativos de IA</a>
-          <a href="#proceso" role="menuitem">Cómo trabajamos</a>
+        <div class="nav-dropdown" id="dd-impl" role="menu">
+          <a href="ia-nube-empresa.html" role="menuitem">Copilot, Gemini y Claude para empresa</a>
+          <a href="servidor-ia-local.html" role="menuitem">Servidores y datacenter de IA local</a>
+          <a href="modelos-llm-locales.html" role="menuitem">LLM y modelos de IA locales</a>
         </div>
       </div>
-      <div class="nav-item" id="cybersecurity-menu">
-        <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="cybersecurity-dropdown">
-          Auditorías técnicas
+      <div class="nav-item" id="menu-integr">
+        <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="dd-integr">
+          Integraciones
           <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
         </button>
-        <div class="nav-dropdown" id="cybersecurity-dropdown" role="menu">
-          <a href="pentesting.html" role="menuitem">Revisión según buenas prácticas</a>
-          <a href="analisis-vulnerabilidades.html" role="menuitem">Análisis de vulnerabilidades</a>
-          <a href="auditoria-aplicaciones-web.html" role="menuitem">Auditoría de aplicaciones web</a>
-          <a href="auditoria-redes-fw-wifi.html" role="menuitem">Auditoría de redes locales, FW y Wi-Fi</a>
-          <a href="auditoria-codigo-fuente.html" role="menuitem">Auditoría de código fuente</a>
-          <a href="hardening-sistemas.html" role="menuitem">Hardening de sistemas</a>
-          <a href="ingenieria-social-phishing.html" role="menuitem">Ingeniería social y phishing</a>
+        <div class="nav-dropdown" id="dd-integr" role="menu">
+          <a href="ia-microsoft-365.html" role="menuitem">IA con Microsoft 365, SharePoint y Teams</a>
+          <a href="ia-google-workspace.html" role="menuitem">IA con Google Workspace</a>
+          <a href="ia-erp-bases-datos.html" role="menuitem">IA conectada a tu ERP y bases de datos</a>
+          <a href="conectores-mcp.html" role="menuitem">Conectores MCP</a>
         </div>
       </div>
-      <div class="nav-item" id="compliance-menu">
-        <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="compliance-dropdown">
-          Cumplimiento normativo
+      <div class="nav-item" id="menu-agentes">
+        <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="dd-agentes">
+          Agentes y automatización
           <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
         </button>
-        <div class="nav-dropdown" id="compliance-dropdown" role="menu">
-          <a href="certificacion-iso-27001.html" role="menuitem">Certificación ISO 27001</a>
-          <a href="adecuacion-nis2.html" role="menuitem">Adecuación a NIS2</a>
-          <a href="ens-adecuacion.html" role="menuitem">ENS y adecuación de sistemas</a>
-          <a href="rgpd-proteccion-datos.html" role="menuitem">RGPD y protección de datos</a>
-          <a href="preparacion-certificaciones.html" role="menuitem">Preparación de certificaciones</a>
+        <div class="nav-dropdown" id="dd-agentes" role="menu">
+          <a href="agentes-ia.html" role="menuitem">Agentes de IA</a>
+          <a href="orquestacion-multiagente.html" role="menuitem">Orquestación y correlación de agentes</a>
+          <a href="automatizacion-procesos.html" role="menuitem">Mejora y automatización de procesos</a>
+          <a href="automatizacion-it.html" role="menuitem">Automatización del departamento IT</a>
         </div>
       </div>
-      <div class="nav-item" id="risk-menu">
-        <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="risk-dropdown">
-          Riesgos y respuesta
+      <div class="nav-item" id="menu-chat">
+        <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="dd-chat">
+          Chatbots
           <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
         </button>
-        <div class="nav-dropdown" id="risk-dropdown" role="menu">
-          <a href="analisis-gestion-riesgos.html" role="menuitem">Análisis y gestión de riesgos</a>
-          <a href="planes-contingencia-bcp-drp.html" role="menuitem">Planes de contingencia (BCP/DRP)</a>
-          <a href="respuesta-incidentes.html" role="menuitem">Respuesta a incidentes</a>
-          <a href="analisis-forense.html" role="menuitem">Análisis forense digital</a>
+        <div class="nav-dropdown" id="dd-chat" role="menu">
+          <a href="chatbot-privado-empresa.html" role="menuitem">Chatbot privado para empresa</a>
+          <a href="chatbot-documentacion-tecnica.html" role="menuitem">Chatbot de documentación técnica</a>
         </div>
       </div>
-      <div class="nav-item" id="development-menu">
-        <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="development-dropdown">
-          Formación y concienciación
+      <div class="nav-item" id="menu-mant">
+        <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="dd-mant">
+          Mantenimiento
           <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
         </button>
-        <div class="nav-dropdown" id="development-dropdown" role="menu">
-          <a href="formacion-ciberseguridad.html" role="menuitem">Formación en ciberseguridad</a>
-          <a href="simulacros-phishing.html" role="menuitem">Simulacros de phishing</a>
-          <a href="concienciacion-direccion.html" role="menuitem">Concienciación para dirección</a>
-          <a href="buenas-practicas-empleados.html" role="menuitem">Buenas prácticas para empleados</a>
+        <div class="nav-dropdown" id="dd-mant" role="menu">
+          <a href="mantenimiento-ia.html" role="menuitem">Mantenimiento y soporte de IA</a>
+          <a href="monitorizacion-errores-ia.html" role="menuitem">Monitorización y control de errores</a>
+          <a href="actualizacion-modelos.html" role="menuitem">Actualización de modelos y sistemas</a>
+        </div>
+      </div>
+      <div class="nav-item" id="menu-costes">
+        <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="dd-costes">
+          Costes
+          <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="nav-dropdown" id="dd-costes" role="menu">
+          <a href="presupuesto-ia.html" role="menuitem">Presupuesto de IA</a>
+          <a href="control-costes-licencias.html" role="menuitem">Control de costes de licencias de IA</a>
+          <a href="seleccion-modelos-eficientes.html" role="menuitem">Selección de modelos eficientes y de menor coste</a>
         </div>
       </div>
     </nav>
-    <a class="nav-cta" href="contacto.html">Contacto</a><nav class="lang-switch" aria-label="Language"><a href="index.html" lang="es" aria-current="true">ES</a><a href="en/index.html" lang="en" aria-current="false">EN</a></nav>
+    <a class="nav-cta" href="contacto.html">Pide presupuesto</a>
     <button class="nav-burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
   </div>
 </header>
@@ -1250,428 +1284,298 @@
 <section class="hero" id="top">
   <div class="hero-bg" id="heroBg" aria-hidden="true">
     <canvas id="heroCanvas"></canvas>
-    <video id="heroVideo" autoplay muted loop playsinline preload="auto">
-      <source src="video/cyber-bg.mp4" type="video/mp4">
-    </video>
   </div>
   <div class="wrap hero-grid">
     <div>
       <a class="logo hero-logo" href="#top" aria-label="desedit">
-        <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><defs><clipPath id="lc1"><rect width="48" height="48" rx="12"/></clipPath></defs><image href="img/desedit-logo.jpg" xlink:href="img/desedit-logo.jpg" x="0" y="0" width="48" height="48" preserveAspectRatio="xMidYMid slice" clip-path="url(#lc1)"/></svg>
+        <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <defs><linearGradient id="sgrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b8bff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+          <rect width="48" height="48" rx="12" fill="url(#sgrad)"/>
+          <path d="M33 14H16v10h16v10H15" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="miter"/>
+          <circle cx="34.5" cy="14" r="3" fill="#fff"/>
+          <circle cx="13.5" cy="34" r="3" fill="#fff"/>
+        </svg>
         <span class="logo-word">desed<b>it</b></span>
       </a>
-      <h1>Te ayudamos a prepararte en ciberseguridad y cumplimiento, también en IA</h1>
-      <p>No certificamos: te ayudamos a preparar la auditoría y la certificación en ISO 27001, ISO 42001, NIS2, ENS y AI Act. Revisamos tus sistemas, incluidos los de IA, según buenas prácticas y marcos de referencia, antes de que lo haga un atacante.</p>
+      <h1>Inteligencia artificial para pymes, de la idea al mantenimiento</h1>
+      <p>Implantamos la IA que encaja con tu empresa: Copilot en Microsoft 365, Gemini en Google Workspace, Claude o modelos en tus propios servidores. La conectamos con tu ERP y tus herramientas, automatizamos procesos y la mantenemos funcionando. Siempre con presupuesto cerrado.</p>
       <div class="cta-row">
-        <a class="btn-primary" href="contacto.html">Habla con nosotros y solicita tu presupuesto</a>
+        <a class="btn-primary" href="contacto.html?servicio=presupuesto-ia">Pide tu presupuesto de IA</a>
+        <a class="btn-ghost" href="#servicios">Ver servicios</a>
       </div>
-      <div class="hero-highlights" aria-label="Ventajas de auditar con desedit">
+      <div class="hero-highlights" aria-label="Por qué trabajar con desedit">
         <div class="hero-highlight">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 3l7 3v5c0 4.5-3 7.5-7 10-4-2.5-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/>
-          </svg>
-          <div><strong>ISO 27001, NIS2 y AI Act</strong><span>Cumplimiento normativo real</span></div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 10-4-2.5-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+          <div><strong>Nube, local o híbrida</strong><span>La opción que encaja contigo</span></div>
         </div>
         <div class="hero-highlight">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/>
-          </svg>
-          <div><strong>Análisis de infraestructura</strong><span>Blue team: detectar antes que un atacante</span></div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/></svg>
+          <div><strong>Microsoft 365 y Google</strong><span>Integrada con tu ERP y tus datos</span></div>
         </div>
         <div class="hero-highlight">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M4 16l5-5 4 4 7-8"/><path d="M15 7h5v5"/>
-          </svg>
-          <div><strong>Informes accionables</strong><span>Priorizados por riesgo real</span></div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16l5-5 4 4 7-8"/><path d="M15 7h5v5"/></svg>
+          <div><strong>Costes bajo control</strong><span>Licencias y modelos ajustados</span></div>
         </div>
       </div>
     </div>
-    <div class="hero-report run" role="img" aria-label="Ejemplo de informe de auditoría con nivel de riesgo, hallazgos priorizados y avance de cumplimiento">
+    <div class="hero-report run" role="img" aria-label="Ejemplo de propuesta de IA para una pyme con horas ahorradas, modelo, equipo, integraciones y uso de recursos">
       <div class="rp-head">
-        <span class="rp-title">Informe de auditoría</span>
-        <span class="rp-tag">Confidencial</span>
+        <span class="rp-title">Ejemplo de propuesta</span>
+        <span class="rp-tag">Asistente en Microsoft 365</span>
       </div>
       <div class="rp-score">
         <svg viewBox="0 0 80 80" aria-hidden="true">
           <circle cx="40" cy="40" r="34" class="rp-track"/>
           <circle cx="40" cy="40" r="34" class="rp-arc" pathLength="100"/>
         </svg>
-        <div class="rp-score-num"><strong>72</strong><span>/100</span></div>
-        <div class="rp-score-txt"><b>Nivel de riesgo: medio</b><span>12 acciones priorizadas</span></div>
+        <div class="rp-score-num"><strong>60</strong><span>h/mes</span></div>
+        <div class="rp-score-txt"><b>Horas ahorradas al mes</b><span>Amortización estimada: 5 meses</span></div>
       </div>
       <ul class="rp-list">
-        <li><i class="sev s-crit">Alto riesgo</i><span>Chatbot de RRHH con datos personales sin DPIA</span></li>
-        <li><i class="sev s-high">Shadow AI</i><span>Herramientas de IA sin aprobar en uso</span></li>
-        <li><i class="sev s-med">Sin supervisión</i><span>Procesos automatizados sin supervisión humana</span></li>
-        <li><i class="sev s-low">Limitado</i><span>Política de uso de IA pendiente</span></li>
+        <li><i class="sev s-k">IA</i><span>Microsoft 365 Copilot</span></li>
+        <li><i class="sev s-k">Licencias</i><span>15 de 40 usuarios</span></li>
+        <li><i class="sev s-k">Conecta</i><span>Teams, Outlook y SharePoint</span></li>
+        <li><i class="sev s-k">Soporte</i><span>Revisión trimestral</span></li>
       </ul>
       <div class="rp-comp">
-        <div><label>ISO 27001</label><div class="rp-bar"><em style="--w:41%"></em></div><b>41%</b></div>
-        <div><label>NIS2</label><div class="rp-bar"><em style="--w:58%"></em></div><b>58%</b></div>
+        <div><label>Adopción</label><div class="rp-bar"><em style="--w:80%"></em></div><b>80%</b></div>
+        <div><label>En local</label><div class="rp-bar"><em style="--w:0%"></em></div><b>0%</b></div>
       </div>
+      <p class="rp-note">Cifras orientativas de un caso tipo. Cada presupuesto se calcula con tus datos.</p>
     </div>
   </div>
 </section>
 
 <style>
-  @keyframes svcDotDrift {
-    from { background-position: 0 0; }
-    to { background-position: 26px 26px; }
-  }
-  @keyframes svcGlowFloat {
-    0% { transform: translate(-6%, -4%) scale(1); opacity: .75; }
-    50% { transform: translate(6%, 5%) scale(1.12); opacity: 1; }
-    100% { transform: translate(-6%, -4%) scale(1); opacity: .75; }
-  }
-  @keyframes svcScan {
-    0% { transform: translateY(-100%); opacity: 0; }
-    15% { opacity: .9; }
-    85% { opacity: .9; }
-    100% { transform: translateY(100vh); opacity: 0; }
-  }
+  @keyframes svcDotDrift { from { background-position: 0 0; } to { background-position: 26px 26px; } }
+  @keyframes svcGlowFloat { 0% { transform: translate(-6%, -4%) scale(1); opacity: .75; } 50% { transform: translate(6%, 5%) scale(1.12); opacity: 1; } 100% { transform: translate(-6%, -4%) scale(1); opacity: .75; } }
   #servicios { position: relative; overflow: hidden; background-color: var(--bg); background-image: radial-gradient(circle, color-mix(in srgb, var(--text-primary) 9%, transparent) 1px, transparent 1px); background-size: 26px 26px; animation: svcDotDrift 18s linear infinite; }
   #servicios > .wrap { position: relative; z-index: 1; }
   #servicios .svc-glow { position: absolute; width: 520px; height: 520px; top: -160px; right: -120px; border-radius: 50%; background: radial-gradient(circle, color-mix(in srgb, var(--accent) 45%, transparent), transparent 65%); filter: blur(10px); z-index: 0; pointer-events: none; animation: svcGlowFloat 11s ease-in-out infinite; }
   #servicios .svc-glow.b { top: auto; bottom: -200px; right: auto; left: -160px; width: 440px; height: 440px; background: radial-gradient(circle, color-mix(in srgb, #22d3ee 30%, transparent), transparent 65%); animation-duration: 15s; animation-direction: reverse; }
-  #servicios .svc-scan { position: absolute; left: 0; right: 0; top: 0; height: 2px; background: linear-gradient(90deg, transparent, var(--accent), transparent); z-index: 0; pointer-events: none; animation: svcScan 9s linear infinite; }
+  #casos .service-card, #mantenimiento .service-card, #opciones .service-card, #proceso .service-card { transition: opacity .4s ease-out, transform .4s ease-out, box-shadow .3s ease; transition-delay: 0s !important; }
+  #casos .service-card.will-animate, #opciones .service-card.will-animate, #proceso .service-card.will-animate { opacity: 0; transform: translateY(20px); }
+  #casos .service-card.will-animate.in-view, #opciones .service-card.will-animate.in-view, #proceso .service-card.will-animate.in-view { opacity: 1; transform: translateY(0); }
   @media (prefers-reduced-motion: reduce) {
-    #servicios, #servicios .svc-glow, #servicios .svc-scan { animation: none; }
+    #servicios, #servicios .svc-glow { animation: none; }
+    #casos .service-card, #opciones .service-card, #proceso .service-card { transition: none; opacity: 1; transform: none; }
   }
 </style>
 <section class="services" id="servicios">
   <div class="svc-glow" aria-hidden="true"></div>
   <div class="svc-glow b" aria-hidden="true"></div>
-  <div class="svc-scan" aria-hidden="true"></div>
   <div class="wrap">
     <div class="products-heading" style="margin-bottom: 8px;">
       <div>
-        <h2>Servicios de IA</h2>
-        <p>Adopta IA sin miedo a la multa, a la fuga de datos ni al ataque.</p>
+        <h2>Qué hacemos</h2>
+        <p>Un único equipo para todo el camino. Puedes contratar solo una parte o el proyecto completo.</p>
       </div>
-      <span class="products-pill">IA</span>
+      <span class="products-pill">Servicios</span>
     </div>
     <div class="services-carousel" aria-label="Imágenes de nuestros servicios">
       <div class="services-carousel-track">
         <div class="services-carousel-slide">
-          <img src="img/red-team-ia.svg" alt="Pantallas con código y análisis de seguridad" loading="lazy">
-          <div class="services-carousel-caption">Blue team de IA</div>
+          <img src="img/integraciones.svg" alt="Conexiones entre la IA y las aplicaciones de la empresa" loading="lazy">
+          <div class="services-carousel-caption">Microsoft 365, Google Workspace y ERP</div>
         </div>
         <div class="services-carousel-slide">
-          <img src="img/analisis-vulnerabilidades.svg" alt="Análisis de vulnerabilidades en sistemas" loading="lazy">
-          <div class="services-carousel-caption">Análisis de vulnerabilidades</div>
+          <img src="img/ia-local.svg" alt="Servidor con GPU para ejecutar modelos de IA en local" loading="lazy">
+          <div class="services-carousel-caption">Servidores de IA local</div>
         </div>
         <div class="services-carousel-slide">
-          <img src="img/monitorizacion.svg" alt="Sala de control y monitorización de seguridad" loading="lazy">
-          <div class="services-carousel-caption">Monitorización y respuesta</div>
+          <img src="img/agentes.svg" alt="Varios agentes de IA conectados a un coordinador" loading="lazy">
+          <div class="services-carousel-caption">Agentes coordinados</div>
         </div>
         <div class="services-carousel-slide">
-          <img src="img/iso-nis2.svg" alt="Documentación y cumplimiento normativo" loading="lazy">
-          <div class="services-carousel-caption">ISO 27001 y NIS2</div>
+          <img src="img/chatbot.svg" alt="Conversación con un chatbot interno" loading="lazy">
+          <div class="services-carousel-caption">Chatbots privados</div>
         </div>
         <div class="services-carousel-slide">
-          <img src="img/rag-agentes.svg" alt="Equipo analizando datos de seguridad" loading="lazy">
-          <div class="services-carousel-caption">Seguridad de RAG y agentes</div>
+          <img src="img/mantenimiento.svg" alt="Panel de monitorización con la actividad del sistema" loading="lazy">
+          <div class="services-carousel-caption">Mantenimiento y monitorización</div>
         </div>
 
         <!-- Duplicado para crear un carrusel continuo -->
         <div class="services-carousel-slide" aria-hidden="true">
-          <img src="img/red-team-ia.svg" alt="" loading="lazy">
-          <div class="services-carousel-caption">Blue team de IA</div>
+          <img src="img/integraciones.svg" alt="" loading="lazy">
+          <div class="services-carousel-caption">Microsoft 365, Google Workspace y ERP</div>
         </div>
         <div class="services-carousel-slide" aria-hidden="true">
-          <img src="img/analisis-vulnerabilidades.svg" alt="" loading="lazy">
-          <div class="services-carousel-caption">Análisis de vulnerabilidades</div>
+          <img src="img/ia-local.svg" alt="" loading="lazy">
+          <div class="services-carousel-caption">Servidores de IA local</div>
         </div>
         <div class="services-carousel-slide" aria-hidden="true">
-          <img src="img/monitorizacion.svg" alt="" loading="lazy">
-          <div class="services-carousel-caption">Monitorización y respuesta</div>
+          <img src="img/agentes.svg" alt="" loading="lazy">
+          <div class="services-carousel-caption">Agentes coordinados</div>
         </div>
         <div class="services-carousel-slide" aria-hidden="true">
-          <img src="img/iso-nis2.svg" alt="" loading="lazy">
-          <div class="services-carousel-caption">ISO 27001 y NIS2</div>
+          <img src="img/chatbot.svg" alt="" loading="lazy">
+          <div class="services-carousel-caption">Chatbots privados</div>
         </div>
         <div class="services-carousel-slide" aria-hidden="true">
-          <img src="img/rag-agentes.svg" alt="" loading="lazy">
-          <div class="services-carousel-caption">Seguridad de RAG y agentes</div>
+          <img src="img/mantenimiento.svg" alt="" loading="lazy">
+          <div class="services-carousel-caption">Mantenimiento y monitorización</div>
         </div>
       </div>
-
-
-    <div class="service-grid">
-
-      <div class="service-card">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="3" y="4" width="18" height="6" rx="1"/>
-          <rect x="3" y="14" width="18" height="6" rx="1"/>
-          <circle cx="7" cy="7" r="0.6" fill="currentColor" stroke="none"/>
-          <circle cx="7" cy="17" r="0.6" fill="currentColor" stroke="none"/>
-          <path d="M12 10v4"/>
-        </svg>
-        <h3>Evaluación inicial de riesgo de IA</h3>
-        <p>Inventario de la IA en uso, incluida la shadow AI, con clasificación según el AI Act y gap analysis frente a ISO 42001 y NIST AI RMF.</p>
-        <ul>
-          <li>Inventario de sistemas y shadow AI</li>
-          <li>Clasificación AI Act (prohibido, alto, limitado, mínimo)</li>
-          <li>Gap analysis ISO 42001 / NIST AI RMF</li>
-          <li>Hoja de ruta priorizada</li>
-        </ul>
-      </div>
-
-      <div class="service-card">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 3l7 3v5c0 4.5-3 7.5-7 10-4-2.5-7-5.5-7-10V6l7-3z"/>
-          <path d="M9 12l2 2 4-4"/>
-        </svg>
-        <h3>Preparación para normativa</h3>
-        <p>Políticas, registros, evaluaciones de impacto y documentación técnica para cumplir con el AI Act y el RGPD. Para certificación ISO 42001, preparación completa hasta la auditoría.</p>
-        <ul>
-          <li>Políticas de uso de IA</li>
-          <li>DPIA y FRIA</li>
-          <li>Documentación técnica del AI Act</li>
-          <li>Supervisión humana y gestión de incidentes</li>
-        </ul>
-      </div>
-
-      <div class="service-card">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 2 3 6v6c0 5.2 3.6 9.4 9 10 5.4-.6 9-4.8 9-10V6l-9-4z"/>
-          <path d="M9 12l2 2 4-4"/>
-        </svg>
-        <h3>Revisión de seguridad de implementaciones</h3>
-        <p>Revisamos la arquitectura de RAG, agentes y chatbots antes de producción, con referencia en OWASP Top 10 for LLM y MITRE ATLAS.</p>
-        <ul>
-          <li>Control de accesos y aislamiento de datos</li>
-          <li>Gestión de secretos y claves de API</li>
-          <li>Logging y monitorización</li>
-          <li>Acompañamiento en despliegue seguro</li>
-        </ul>
-      </div>
-
-      <div class="service-card">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 2 3 6v6c0 5.2 3.6 9.4 9 10 5.4-.6 9-4.8 9-10V6l-9-4z"/>
-          <path d="M9 12l2 2 4-4"/>
-        </svg>
-        <h3>Blue team de IA</h3>
-        <p>Monitorización y detección de ataques contra sistemas de IA: prompt injection, abuso de agentes y fuga de datos, con respuesta a incidentes y plan de mejora.</p>
-        <ul>
-          <li>Detección de prompt injection</li>
-          <li>Monitorización de logs y trazas de agentes</li>
-          <li>Respuesta a incidentes en IA</li>
-          <li>Endurecimiento de integraciones</li>
-        </ul>
-      </div>
-
-      <div class="service-card">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="3" y="4" width="18" height="6" rx="1"/>
-          <rect x="3" y="14" width="18" height="6" rx="1"/>
-          <path d="M12 10v4"/>
-        </svg>
-        <h3>Acompañamiento en despliegue seguro</h3>
-        <p>Tu equipo o tu agencia implementa; nosotros diseñamos la arquitectura y aprobamos el paso a producción.</p>
-        <ul>
-          <li>Diseño de arquitectura segura</li>
-          <li>Revisión previa a producción</li>
-          <li>Aprobación por entregable</li>
-        </ul>
-      </div>
-
-      <div class="service-card">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M3 12a9 9 0 1 0 3-6.7"/>
-          <path d="M3 4v4h4"/>
-          <path d="M12 7v5l3 2"/>
-        </svg>
-        <h3>Monitorización y cumplimiento continuo</h3>
-        <p>Seguimiento de cambios normativos, actualización de políticas y respuesta a cuestionarios de clientes y auditores.</p>
-        <ul>
-          <li>Revisión trimestral</li>
-          <li>Seguimiento del AI Act y estándares</li>
-          <li>Formación periódica</li>
-          <li>Cuota mensual</li>
-        </ul>
-      </div>
-
     </div>
 
+    <div class="service-grid" style="margin-top: 42px;">
+      <div class="service-card">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h5M8 17h3"/><path d="M16 15l1.5 1.5L20 14"/></svg>
+        <h3>Costes bajo control</h3>
+        <p>Presupuesto antes de empezar, licencias de Copilot, Gemini o Claude ajustadas al uso real y el modelo más eficiente para cada tarea.</p>
+        <ul><li><a href="presupuesto-ia.html">Presupuesto de IA</a></li><li><a href="control-costes-licencias.html">Control de costes de licencias de IA</a></li><li><a href="seleccion-modelos-eficientes.html">Selección de modelos eficientes y de menor coste</a></li></ul>
+      </div>
+      <div class="service-card">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18h10a4 4 0 0 0 0-8 6 6 0 0 0-11.5 1.5A3.5 3.5 0 0 0 7 18z"/></svg>
+        <h3>IA en tu suite y en la nube</h3>
+        <p>Activamos y configuramos Copilot, Gemini o Claude con cuentas de empresa, permisos revisados y formación para tu equipo.</p>
+        <ul><li><a href="ia-nube-empresa.html">Copilot, Gemini y Claude para empresa</a></li><li><a href="ia-microsoft-365.html">IA con Microsoft 365, SharePoint y Teams</a></li><li><a href="ia-google-workspace.html">IA con Google Workspace</a></li></ul>
+      </div>
+      <div class="service-card">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="1"/><rect x="3" y="14" width="18" height="6" rx="1"/><circle cx="7" cy="7" r="0.6" fill="currentColor" stroke="none"/><circle cx="7" cy="17" r="0.6" fill="currentColor" stroke="none"/><path d="M12 10v4"/></svg>
+        <h3>IA local en tus servidores</h3>
+        <p>Cuando los datos no deben salir de la empresa: servidores con GPU y modelos abiertos en tu oficina o tu CPD, con coste fijo.</p>
+        <ul><li><a href="servidor-ia-local.html">Servidores y datacenter de IA local</a></li><li><a href="modelos-llm-locales.html">LLM y modelos de IA locales</a></li></ul>
+      </div>
+      <div class="service-card">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="4" cy="5" r="2"/><circle cx="20" cy="5" r="2"/><circle cx="4" cy="19" r="2"/><circle cx="20" cy="19" r="2"/><path d="M6 6.5l3.8 3.6M18 6.5l-3.8 3.6M6 17.5l3.8-3.6M18 17.5l-3.8-3.6"/></svg>
+        <h3>Conexión con tus sistemas</h3>
+        <p>La IA consulta tu ERP, tu CRM y tus bases de datos, y usa tus herramientas mediante conectores MCP con permisos mínimos.</p>
+        <ul><li><a href="ia-erp-bases-datos.html">IA conectada a tu ERP y bases de datos</a></li><li><a href="conectores-mcp.html">Conectores MCP</a></li></ul>
+      </div>
+      <div class="service-card">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M10.8 7.2L6.2 15.8M13.2 7.2l4.6 8.6M7.5 18h9"/></svg>
+        <h3>Agentes y automatización</h3>
+        <p>Agentes que hacen tareas completas, varios agentes coordinados y automatizaciones que quitan trabajo repetitivo a administración e IT.</p>
+        <ul><li><a href="agentes-ia.html">Agentes de IA</a></li><li><a href="orquestacion-multiagente.html">Orquestación y correlación de agentes</a></li><li><a href="automatizacion-procesos.html">Mejora y automatización de procesos</a></li><li><a href="automatizacion-it.html">Automatización del departamento IT</a></li></ul>
+      </div>
+      <div class="service-card">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg>
+        <h3>Chatbots privados</h3>
+        <p>Un asistente propio para todo el equipo y un chatbot que responde con tu documentación técnica, citando siempre la fuente.</p>
+        <ul><li><a href="chatbot-privado-empresa.html">Chatbot privado para empresa</a></li><li><a href="chatbot-documentacion-tecnica.html">Chatbot de documentación técnica</a></li></ul>
+      </div>
     </div>
   </div>
 </section>
 
-<style>
-  #ciberseguridad .service-card,
-  #marcos .service-card {
-    transition: opacity .4s ease-out, transform .4s ease-out, box-shadow .3s ease;
-    transition-delay: 0s !important;
-  }
-  #ciberseguridad .service-card.will-animate,
-  #marcos .service-card.will-animate {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  #ciberseguridad .service-card.will-animate.in-view,
-  #marcos .service-card.will-animate.in-view {
-    opacity: 1;
-    transform: translateY(0);
-  }
-  #ciberseguridad .service-card.in-view:hover,
-  #marcos .service-card.in-view:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 18px 40px rgba(37, 84, 232, .18);
-    transition-delay: 0s;
-  }
-  #ciberseguridad .service-card .icon,
-  #marcos .service-card .icon {
-    transition: transform .8s cubic-bezier(.22,.61,.36,1);
-  }
-  #ciberseguridad .service-card li,
-  #marcos .service-card li {
-    transition: transform .4s ease, color .3s ease;
-  }
-  @media (prefers-reduced-motion: reduce) {
-    #ciberseguridad .service-card, #ciberseguridad .service-card.will-animate,
-    #marcos .service-card, #marcos .service-card.will-animate {
-      transition: none; opacity: 1; transform: none; filter: none;
-    }
-  }
-</style>
-<section id="ciberseguridad" style="padding: 72px 0; background-color: var(--bg); background-image: radial-gradient(circle, color-mix(in srgb, var(--text-primary) 9%, transparent) 1px, transparent 1px); background-size: 26px 26px;">
+<section id="casos" style="padding: 72px 0; background-color: var(--bg); background-image: radial-gradient(circle, color-mix(in srgb, var(--text-primary) 9%, transparent) 1px, transparent 1px); background-size: 26px 26px;">
   <div class="wrap">
     <div class="products-heading">
       <div>
-        <h2>Ciberseguridad y cumplimiento</h2>
-        <p>Auditorías técnicas, cumplimiento normativo y gestión de riesgos para toda tu infraestructura.</p>
+        <h2>Lo que nos piden las pymes</h2>
+        <p>Problemas reales de empresas de 10 a 250 personas, y cómo los resolvemos.</p>
       </div>
-      <span class="products-pill">Ciberseguridad</span>
+      <span class="products-pill">Casos</span>
     </div>
     <div class="service-grid">
-      <div class="service-card">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="3" y="4" width="18" height="6" rx="1"/>
-          <rect x="3" y="14" width="18" height="6" rx="1"/>
-          <circle cx="7" cy="7" r="0.6" fill="currentColor" stroke="none"/>
-          <circle cx="7" cy="17" r="0.6" fill="currentColor" stroke="none"/>
-          <path d="M12 10v4"/>
-        </svg>
-        <h3>Análisis técnico de infraestructura</h3>
-        <p>Revisamos tu infraestructura de forma completa: sistemas, aplicaciones y redes, contrastándola con buenas prácticas y marcos de referencia. Te entregamos un plan priorizado para corregir lo que encontremos.</p>
-        <ul>
-          <li>Revisión de configuraciones y accesos frente a buenas prácticas</li>
-          <li>Análisis de vulnerabilidades</li>
-          <li>Auditorías para sitios web</li>
-          <li>Auditoría de redes locales, FW y Wi-Fi</li>
-          <li>Campañas de phishing</li>
-        </ul>
+      <div class="service-card case-card">
+        <h3>Integrar IA con Microsoft 365 o Google Workspace</h3>
+        <p>La información está repartida entre carpetas, correos y chats, y nadie encuentra nada.</p>
+        <p class="case-how"><b>Lo que hacemos:</b> Copilot o Gemini bien configurados y un asistente en Teams o Google Chat que responde con tus documentos, respetando los permisos.</p>
+        <a class="svc-more" href="ia-microsoft-365.html">Ver el servicio</a>
       </div>
-      <div class="service-card">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 3l7 3v5c0 4.5-3 7.5-7 10-4-2.5-7-5.5-7-10V6l7-3z"/>
-          <path d="M9 12l2 2 4-4"/>
-        </svg>
-        <h3>Cumplimiento normativo</h3>
-        <p>Te ayudamos a preparar la adecuación y la certificación, con la documentación y las evidencias que exige cada norma. Nosotros preparamos; la certificación la emite un organismo acreditado.</p>
-        <ul>
-          <li>Preparación para la certificación ISO 27001</li>
-          <li>Adecuación a la directiva NIS2</li>
-          <li>Esquema Nacional de Seguridad (ENS)</li>
-          <li>RGPD y protección de datos</li>
-          <li>Auditorías de cumplimiento periódicas</li>
-        </ul>
+      <div class="service-card case-card">
+        <h3>Conectar una IA con el ERP o una base de datos</h3>
+        <p>Para saber cómo van las ventas o el stock hay que pedir un informe a quien sabe sacar los datos.</p>
+        <p class="case-how"><b>Lo que hacemos:</b> Preguntas en lenguaje normal al ERP, con acceso de solo lectura y cada consulta registrada.</p>
+        <a class="svc-more" href="ia-erp-bases-datos.html">Ver el servicio</a>
       </div>
-      <div class="service-card">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 2 3 6v6c0 5.2 3.6 9.4 9 10 5.4-.6 9-4.8 9-10V6l-9-4z"/>
-          <path d="M9 12l2 2 4-4"/>
-        </svg>
-        <h3>Gestión de riesgos y respuesta</h3>
-        <p>Analizamos el riesgo real de tu negocio y dejamos preparados los planes para reaccionar rápido cuando algo falla.</p>
-        <ul>
-          <li>Análisis y gestión de riesgos</li>
-          <li>Planes de contingencia y continuidad (BCP/DRP)</li>
-          <li>Respuesta a incidentes</li>
-          <li>Formación y concienciación del equipo</li>
-        </ul>
+      <div class="service-card case-card">
+        <h3>Automatizar tareas del departamento IT</h3>
+        <p>IT se pasa la semana con altas, contraseñas y tickets repetidos en lugar de mejorar los sistemas.</p>
+        <p class="case-how"><b>Lo que hacemos:</b> Tickets clasificados solos, altas y bajas automáticas y autoservicio para los empleados.</p>
+        <a class="svc-more" href="automatizacion-it.html">Ver el servicio</a>
+      </div>
+      <div class="service-card case-card">
+        <h3>Un chatbot interno con la documentación técnica</h3>
+        <p>Los manuales tienen cientos de páginas y las mismas dudas llegan una y otra vez al técnico con más experiencia.</p>
+        <p class="case-how"><b>Lo que hacemos:</b> Respuestas en segundos con enlace a la página exacta del manual o del procedimiento.</p>
+        <a class="svc-more" href="chatbot-documentacion-tecnica.html">Ver el servicio</a>
+      </div>
+      <div class="service-card case-card">
+        <h3>Pagamos licencias de IA que nadie usa</h3>
+        <p>Copilot para toda la plantilla, ChatGPT en varias tarjetas y nadie sabe cuánto se gasta al mes.</p>
+        <p class="case-how"><b>Lo que hacemos:</b> Inventario del gasto, licencias sin uso recuperadas y alertas para que la factura no se dispare.</p>
+        <a class="svc-more" href="control-costes-licencias.html">Ver el servicio</a>
+      </div>
+      <div class="service-card case-card">
+        <h3>La factura de la API no para de crecer</h3>
+        <p>El chatbot o los agentes usan el modelo más caro para todo, también para tareas sencillas.</p>
+        <p class="case-how"><b>Lo que hacemos:</b> Cada petición va al modelo más eficiente que la resuelve bien, con el ahorro medido.</p>
+        <a class="svc-more" href="seleccion-modelos-eficientes.html">Ver el servicio</a>
       </div>
     </div>
   </div>
 </section>
 
-<section id="marcos" style="padding: 72px 0; background-color: var(--bg); background-image: radial-gradient(circle, color-mix(in srgb, var(--text-primary) 9%, transparent) 1px, transparent 1px); background-size: 26px 26px;">
+<section id="mantenimiento" style="padding: 72px 0; background-color: var(--bg); background-image: radial-gradient(circle, color-mix(in srgb, var(--text-primary) 9%, transparent) 1px, transparent 1px); background-size: 26px 26px;">
   <div class="wrap">
     <div class="products-heading">
       <div>
-        <h2>Marcos normativos y de referencia</h2>
-        <p>Trabajamos con la normativa y los estándares que aplican a tu caso, y los citamos en cada entregable.</p>
+        <h2>Y después, lo mantenemos</h2>
+        <p>La IA no se instala y se olvida: los modelos cambian, las licencias se ajustan y las integraciones fallan. Nos encargamos con una cuota mensual.</p>
       </div>
-      <span class="products-pill">Referencias</span>
+      <span class="products-pill">Mantenimiento</span>
     </div>
     <div class="service-grid">
-      <div class="service-card">
-        <h3>Normativa</h3>
-        <p>Obligaciones según tu rol: proveedor o desplegador.</p>
-        <ul>
-          <li>AI Act (calendario 2025–2027)</li>
-          <li>RGPD</li>
-          <li>NIS2</li>
-          <li>DORA (sector financiero)</li>
-          <li>Esquema Nacional de Seguridad (ENS)</li>
-        </ul>
+      <div class="service-card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg><h3>Mantenimiento y soporte de IA</h3><p>Soporte a incidencias con tiempos de respuesta acordados, informe mensual y bolsa de horas para mejoras.</p><a class="svc-more" href="mantenimiento-ia.html">Ver el servicio</a></div>
+      <div class="service-card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg><h3>Monitorización y control de errores</h3><p>Alertas antes de que un usuario note el fallo: disponibilidad, errores, calidad de las respuestas y costes.</p><a class="svc-more" href="monitorizacion-errores-ia.html">Ver el servicio</a></div>
+      <div class="service-card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg><h3>Actualización de modelos y sistemas</h3><p>Nuevos modelos y versiones probados con tus casos antes de cambiar, sin cortes y con vuelta atrás.</p><a class="svc-more" href="actualizacion-modelos.html">Ver el servicio</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="opciones" style="padding: 72px 0; background-color: var(--bg); background-image: radial-gradient(circle, color-mix(in srgb, var(--text-primary) 9%, transparent) 1px, transparent 1px); background-size: 26px 26px;">
+  <div class="wrap">
+    <div class="products-heading">
+      <div>
+        <h2>¿Nube, local o híbrida?</h2>
+        <p>No hay una respuesta única. Te recomendamos la que encaja con tus herramientas, tus datos y tu presupuesto, aunque sea la más sencilla.</p>
       </div>
-      <div class="service-card">
-        <h3>Estándares de gestión</h3>
-        <p>Sistemas de gestión y marcos de riesgo.</p>
-        <ul>
-          <li>ISO/IEC 42001</li>
-          <li>ISO/IEC 27001</li>
-          <li>ISO/IEC 23894</li>
-          <li>NIST AI RMF</li>
-        </ul>
+      <span class="products-pill">Opciones</span>
+    </div>
+    <div class="service-grid">
+      <div class="service-card opt-card">
+        <h3>En tu suite y en la nube</h3>
+        <p>Microsoft 365 Copilot, Gemini en Google Workspace o Claude, con cuentas de empresa.</p>
+        <ul><li>Los modelos más potentes del mercado</li><li>Sin inversión en hardware</li><li>Dentro de las herramientas que ya usáis</li><li>Pago por usuario o por uso</li></ul>
+        <span class="opt-fit"><b>Encaja con:</b> Empezar rápido y equipos que viven en Microsoft 365 o Google Workspace.</span>
       </div>
-      <div class="service-card">
-        <h3>Seguridad técnica</h3>
-        <p>Guías para evaluar y atacar sistemas.</p>
-        <ul>
-          <li>OWASP Top 10 for LLM Applications</li>
-          <li>OWASP AI Exchange</li>
-          <li>MITRE ATLAS</li>
-          <li>Guías de ENISA</li>
-        </ul>
+      <div class="service-card opt-card">
+        <h3>Local</h3>
+        <p>Modelos abiertos en un servidor de tu empresa.</p>
+        <ul><li>Los datos no salen de tu red</li><li>Coste fijo, sin pago por uso</li><li>Funciona aunque falle internet</li><li>Requiere una inversión inicial en hardware</li></ul>
+        <span class="opt-fit"><b>Encaja con:</b> Datos sensibles, uso diario intenso y presupuesto predecible.</span>
+      </div>
+      <div class="service-card opt-card">
+        <h3>Híbrida</h3>
+        <p>Lo sensible en local, lo demás en la nube.</p>
+        <ul><li>Un único punto de acceso para el equipo</li><li>Cada consulta va al modelo adecuado</li><li>Control de costes por departamento</li><li>Algo más de trabajo de integración</li></ul>
+        <span class="opt-fit"><b>Encaja con:</b> Pymes con datos sensibles que no quieren renunciar a Copilot, Gemini o Claude.</span>
       </div>
     </div>
   </div>
 </section>
 
-<style>
-  #proceso .service-card {
-    transition: opacity .4s ease-out, transform .4s ease-out, box-shadow .3s ease;
-    transition-delay: 0s !important;
-  }
-  #proceso .service-card.will-animate { opacity: 0; transform: translateY(20px); }
-  #proceso .service-card.will-animate.in-view { opacity: 1; transform: translateY(0); }
-  #proceso .service-card.in-view:hover { transform: translateY(-6px); box-shadow: 0 18px 40px rgba(37, 84, 232, .18); }
-  @media (prefers-reduced-motion: reduce) {
-    #proceso .service-card, #proceso .service-card.will-animate { transition: none; opacity: 1; transform: none; }
-  }
-</style>
 <section id="proceso" style="padding: 72px 0; background-color: var(--bg); background-image: radial-gradient(circle, color-mix(in srgb, var(--text-primary) 9%, transparent) 1px, transparent 1px); background-size: 26px 26px;">
   <div class="wrap">
     <div class="products-heading">
       <div>
         <h2>Cómo trabajamos</h2>
-        <p>Del primer contacto a la cuota mensual, con entregables firmados en cada fase.</p>
+        <p>Del primer café al mantenimiento, con precio cerrado en cada fase y un único interlocutor.</p>
       </div>
       <span class="products-pill">Proceso</span>
     </div>
     <div class="service-grid">
-      <div class="service-card"><h3>1. Descubrimiento</h3><p>Qué IA usáis, qué datos toca y qué normativa aplica.</p></div>
-      <div class="service-card"><h3>2. Evaluación inicial</h3><p>Informe ejecutivo para dirección e informe técnico para IT.</p></div>
-      <div class="service-card"><h3>3. Hoja de ruta</h3><p>Servicios priorizados por riesgo y plazo legal.</p></div>
-      <div class="service-card"><h3>4. Ejecución por sprints</h3><p>Entregables firmados por el cliente.</p></div>
-      <div class="service-card"><h3>5. Cumplimiento continuo</h3><p>Revisión trimestral, actualización de políticas y cuota mensual.</p></div>
-      <div class="service-card"><h3>6. Preparación para la auditoría</h3><p>Te acompañamos hasta la auditoría. La certificación la emite un organismo acreditado.</p></div>
+      <div class="service-card"><h3>1. Diagnóstico</h3><p>Una reunión para entender tus procesos, herramientas y datos. Sin coste.</p></div>
+      <div class="service-card"><h3>2. Presupuesto cerrado</h3><p>Opciones comparadas (Microsoft 365, Google Workspace, nube o local) con precio, plazos y ahorro estimado.</p></div>
+      <div class="service-card"><h3>3. Piloto</h3><p>Un caso de uso funcionando en pocas semanas con un equipo reducido.</p></div>
+      <div class="service-card"><h3>4. Implantación</h3><p>Lo extendemos a la empresa y lo conectamos con el resto de sistemas.</p></div>
+      <div class="service-card"><h3>5. Formación</h3><p>Sesiones prácticas por departamento con ejemplos de su trabajo.</p></div>
+      <div class="service-card"><h3>6. Mantenimiento</h3><p>Soporte, actualizaciones y control de costes con cuota mensual.</p></div>
     </div>
-    <p style="margin-top: 32px; color: var(--text-secondary); font-size: 15px;">Preparamos y recomendamos; la decisión de cumplimiento y la firma son siempre del cliente. El alcance profesional de cada proyecto queda definido en el contrato.</p>
   </div>
 </section>
 
@@ -1680,96 +1584,90 @@
   <div class="wrap">
     <div class="products-heading">
       <div>
-        <h2>Herramientas y tecnologías</h2>
-        <p>Trabajamos con un conjunto probado de herramientas de análisis y monitorización, junto con los marcos normativos de referencia, para auditar con rigor y evidencias contrastables.</p>
+        <h2>Tecnologías con las que trabajamos</h2>
+        <p>Modelos privados de los grandes proveedores, modelos abiertos para tus servidores y herramientas probadas para conectarlo todo, sin depender de un único proveedor.</p>
       </div>
-      <span class="products-pill">Stack de auditoría</span>
+      <span class="products-pill">Stack de IA</span>
     </div>
-
     <div class="product-categories">
       <article class="product-category">
         <div class="product-category-header">
-          <span class="product-category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>
-          <div><h3>Análisis de vulnerabilidades</h3><small>Detección y priorización de fallos</small></div>
+          <span class="product-category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="1"/><rect x="3" y="14" width="18" height="6" rx="1"/><path d="M12 10v4"/></svg></span>
+          <div><h3>IA local e inferencia</h3><small>Ejecutar modelos en tu servidor</small></div>
         </div>
         <div class="product-grid">
-          <div class="product-logo" style="--brand:#65b32e"><span class="product-mark">OV</span><div><strong>OpenVAS</strong><span>Escaneo de código abierto</span></div></div>
-          <div class="product-logo" style="--brand:#ef4b4c"><span class="product-mark">QL</span><div><strong>Qualys</strong><span>Gestión de vulnerabilidades</span></div></div>
-          <div class="product-logo" style="--brand:#049fd9"><span class="product-mark">NM</span><div><strong>Nmap</strong><span>Descubrimiento de red</span></div></div>
+          <div class="product-logo" style="--brand:#111827"><span class="product-mark">OL</span><div><strong>Ollama</strong><span>Modelos locales sencillos</span></div></div><div class="product-logo" style="--brand:#2554e8"><span class="product-mark">vL</span><div><strong>vLLM</strong><span>Inferencia para muchos usuarios</span></div></div><div class="product-logo" style="--brand:#607078"><span class="product-mark">cpp</span><div><strong>llama.cpp</strong><span>Modelos cuantizados</span></div></div><div class="product-logo" style="--brand:#76b900"><span class="product-mark">NV</span><div><strong>NVIDIA</strong><span>GPU para IA</span></div></div>
         </div>
       </article>
-
-      
-
       <article class="product-category">
         <div class="product-category-header">
-          <span class="product-category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 8h16M7 4v4m10-4v4M5 12h4v4H5zm10 0h4v4h-4zM12 8v12"/></svg></span>
-          <div><h3>SIEM y monitorización</h3><small>Detección y respuesta continua</small></div>
+          <span class="product-category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M8 12h8M12 8v8"/></svg></span>
+          <div><h3>Modelos abiertos</h3><small>Para instalar en tu servidor</small></div>
         </div>
         <div class="product-grid">
-          <div class="product-logo" style="--brand:#00a9e0"><span class="product-mark">WZ</span><div><strong>Wazuh</strong><span>SIEM y XDR abierto</span></div></div>
-          <div class="product-logo" style="--brand:#ef4b4c"><span class="product-mark">SC</span><div><strong>Suricata</strong><span>IDS, IPS y análisis de red</span></div></div>
-          <div class="product-logo" style="--brand:#ee3124"><span class="product-mark">FT</span><div><strong>Fortinet</strong><span>Seguridad perimetral</span></div></div>
-          <div class="product-logo" style="--brand:#005571"><span class="product-mark">EL</span><div><strong>Elastic</strong><span>Análisis de logs</span></div></div>
+          <div class="product-logo" style="--brand:#0866ff"><span class="product-mark">Ll</span><div><strong>Llama</strong><span>Meta</span></div></div><div class="product-logo" style="--brand:#615ced"><span class="product-mark">Qw</span><div><strong>Qwen</strong><span>Alibaba</span></div></div><div class="product-logo" style="--brand:#fa520f"><span class="product-mark">Mi</span><div><strong>Mistral</strong><span>Mistral AI</span></div></div><div class="product-logo" style="--brand:#1a73e8"><span class="product-mark">Ge</span><div><strong>Gemma</strong><span>Google</span></div></div><div class="product-logo" style="--brand:#10a37f"><span class="product-mark">oss</span><div><strong>gpt-oss</strong><span>OpenAI</span></div></div>
         </div>
       </article>
-
       <article class="product-category product-category-wide">
         <div class="product-category-header">
-          <span class="product-category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 3 6v6c0 5.2 3.6 9.4 9 10 5.4-.6 9-4.8 9-10V6l-9-4z"/><path d="M9 12l2 2 4-4"/></svg></span>
-          <div><h3>Marcos normativos y cumplimiento</h3><small>Estándares y referencias de auditoría</small></div>
+          <span class="product-category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>
+          <div><h3>Modelos privados</h3><small>Con cuentas de empresa y datos protegidos</small></div>
         </div>
         <div class="product-grid">
-          <div class="product-logo" style="--brand:#2554e8"><span class="product-mark">ISO</span><div><strong>ISO 27001</strong><span>Sistema de gestión de seguridad</span></div></div>
-          <div class="product-logo" style="--brand:#173aad"><span class="product-mark">N2</span><div><strong>NIS2</strong><span>Directiva europea de ciberseguridad</span></div></div>
-          <div class="product-logo" style="--brand:#607078"><span class="product-mark">ENS</span><div><strong>ENS</strong><span>Esquema Nacional de Seguridad</span></div></div>
-          <div class="product-logo" style="--brand:#0e8ee9"><span class="product-mark">RGPD</span><div><strong>RGPD</strong><span>Protección de datos</span></div></div>
+          <div class="product-logo" style="--brand:#0078d4"><span class="product-mark">Co</span><div><strong>Microsoft Copilot</strong><span>Microsoft 365 y Copilot Studio</span></div></div><div class="product-logo" style="--brand:#c15f3c"><span class="product-mark">Cl</span><div><strong>Claude</strong><span>Anthropic</span></div></div><div class="product-logo" style="--brand:#1a73e8"><span class="product-mark">Ge</span><div><strong>Gemini</strong><span>Google Workspace y Vertex AI</span></div></div><div class="product-logo" style="--brand:#10a37f"><span class="product-mark">GPT</span><div><strong>ChatGPT y GPT</strong><span>OpenAI</span></div></div><div class="product-logo" style="--brand:#0089d6"><span class="product-mark">Az</span><div><strong>Azure AI</strong><span>Modelos privados en Azure</span></div></div><div class="product-logo" style="--brand:#fa520f"><span class="product-mark">ML</span><div><strong>Mistral Large</strong><span>Mistral AI</span></div></div>
         </div>
       </article>
-
       <article class="product-category">
         <div class="product-category-header">
-          <span class="product-category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 8.5 6"/><path d="M21 3v6h-6"/><path d="M8 11h8v6H8z"/><path d="M10 11V9a2 2 0 0 1 4 0v2"/></svg></span>
-          <div><h3>Backup y continuidad</h3><small>Recuperación ante incidentes</small></div>
+          <span class="product-category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/></svg></span>
+          <div><h3>Integración y agentes</h3><small>Conectar la IA con tus sistemas</small></div>
         </div>
         <div class="product-grid">
-          <div class="product-logo" style="--brand:#00b336"><span class="product-mark">VB</span><div><strong>Veeam</strong><span>Backup, réplica y recuperación</span></div></div>
-          <div class="product-logo" style="--brand:#f4a300"><span class="product-mark">HS</span><div><strong>Hornetsecurity</strong><span>Backup y seguridad de Microsoft 365</span></div></div>
-          <div class="product-logo" style="--brand:#00a8e1"><span class="product-mark">WA</span><div><strong>Wasabi</strong><span>Almacenamiento cloud para copias</span></div></div>
+          <div class="product-logo" style="--brand:#2554e8"><span class="product-mark">MCP</span><div><strong>Model Context Protocol</strong><span>Conectores estándar</span></div></div><div class="product-logo" style="--brand:#ea4b71"><span class="product-mark">n8n</span><div><strong>n8n</strong><span>Automatización de flujos</span></div></div><div class="product-logo" style="--brand:#0066ff"><span class="product-mark">PA</span><div><strong>Power Automate</strong><span>Flujos en Microsoft 365</span></div></div><div class="product-logo" style="--brand:#1c3c3c"><span class="product-mark">LG</span><div><strong>LangGraph</strong><span>Orquestación de agentes</span></div></div><div class="product-logo" style="--brand:#0078d4"><span class="product-mark">MG</span><div><strong>Microsoft Graph</strong><span>API de Microsoft 365</span></div></div><div class="product-logo" style="--brand:#34a853"><span class="product-mark">AS</span><div><strong>Apps Script</strong><span>Automatización en Google Workspace</span></div></div>
         </div>
       </article>
-
       <article class="product-category">
         <div class="product-category-header">
-          <span class="product-category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg></span>
-          <div><h3>Análisis forense</h3><small>Investigación tras un incidente</small></div>
+          <span class="product-category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg></span>
+          <div><h3>Datos y documentos</h3><small>Búsqueda sobre tu información</small></div>
         </div>
         <div class="product-grid">
-          <div class="product-logo" style="--brand:#4479a1"><span class="product-mark">AI</span><div><strong>Autopsy</strong><span>Análisis forense digital</span></div></div>
-          <div class="product-logo" style="--brand:#c0765a"><span class="product-mark">VOL</span><div><strong>Volatility</strong><span>Análisis forense de memoria</span></div></div>
+          <div class="product-logo" style="--brand:#dc244c"><span class="product-mark">Qd</span><div><strong>Qdrant</strong><span>Base de datos vectorial</span></div></div><div class="product-logo" style="--brand:#336791"><span class="product-mark">pg</span><div><strong>pgvector</strong><span>Vectores en PostgreSQL</span></div></div><div class="product-logo" style="--brand:#111827"><span class="product-mark">OW</span><div><strong>Open WebUI</strong><span>Chat privado</span></div></div>
+        </div>
+      </article>
+      <article class="product-category">
+        <div class="product-category-header">
+          <span class="product-category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg></span>
+          <div><h3>Operación y monitorización</h3><small>Que todo siga funcionando</small></div>
+        </div>
+        <div class="product-grid">
+          <div class="product-logo" style="--brand:#2496ed"><span class="product-mark">Dk</span><div><strong>Docker</strong><span>Despliegue en contenedores</span></div></div><div class="product-logo" style="--brand:#f46800"><span class="product-mark">Gr</span><div><strong>Grafana</strong><span>Paneles y alertas</span></div></div><div class="product-logo" style="--brand:#e6522c"><span class="product-mark">Pr</span><div><strong>Prometheus</strong><span>Métricas</span></div></div><div class="product-logo" style="--brand:#0a0a0a"><span class="product-mark">Lf</span><div><strong>Langfuse</strong><span>Trazas y coste de la IA</span></div></div><div class="product-logo" style="--brand:#4f46e5"><span class="product-mark">LL</span><div><strong>LiteLLM</strong><span>Pasarela de modelos y límites de gasto</span></div></div>
         </div>
       </article>
     </div>
-
   </div>
 </section>
 
 <section id="sobre-nosotros" style="padding: 72px 0;">
-  <div class="wrap" style="max-width: 720px;">
+  <div class="wrap" style="max-width: 980px;">
     <h2 style="font-size: 26px; margin-bottom: 16px;">Sobre nosotros</h2>
-    <p style="color: var(--text-secondary); font-size: 16px;">En desedit auditamos la ciberseguridad de tu empresa y te acompañamos en el cumplimiento de ISO 27001, NIS2, el ENS y el AI Act, también para tus sistemas de IA. Trabajamos como una extensión de tu equipo, con un punto de contacto claro y sin depender de perfiles internos para cada proyecto.</p>
+    <p style="color: var(--text-secondary); font-size: 16px; max-width: 70ch;">En desedit implantamos inteligencia artificial en pymes que no tienen un equipo de datos propio, tanto en Microsoft 365 y Google Workspace como en la nube o en servidores propios. Venimos de la ciberseguridad y de la infraestructura en entornos multinacionales, así que cada servidor, conector y agente que instalamos sale con permisos mínimos, registros y copias desde el primer día.</p>
+    <div class="about-points">
+      <div><h3>Seguridad de serie</h3><p>Accesos con las cuentas de la empresa, red segmentada y acciones sensibles con confirmación humana.</p></div>
+      <div><h3>Sin ataduras</h3><p>Modelos abiertos, estándares como MCP y documentación completa: tú decides si sigues con nosotros.</p></div>
+      <div><h3>Hablamos claro</h3><p>Presupuestos cerrados, horas ahorradas medidas y un solo interlocutor para todo.</p></div>
+    </div>
   </div>
 </section>
 
-
-
-<footer id="contacto">
+<footer id="contacto" class="site-foot">
   <div class="wrap footer-inner">
-    <span>desedit — Ciberseguridad y cumplimiento, también de IA</span>
-    <a href="mailto:info@desedit.com">info@desedit.com</a>
+    <span>desedit — Implantación, integración y mantenimiento de IA para pymes</span>
+    <span><a href="contacto.html">Contacto</a> · <a href="mailto:info@desedit.com">info@desedit.com</a></span>
   </div>
 </footer>
 
+<script src="js/fondos-ia.js"></script>
 <script>
   (function () {
     var menus = Array.prototype.slice.call(document.querySelectorAll('.nav-item'));
@@ -1847,193 +1745,11 @@
 </script>
 
 <script>
-function initNet(hero, bg, cv, video, maxNodes) {
-  var ctx = cv.getContext('2d');
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var running = true, visible = true, frame = 0, t0 = performance.now();
-  var W = 0, H = 0, nodes = [], edges = [], packets = [], rings = [], cols = [];
-  var mouse = { x: -999, y: -999 };
-  var dark = true, ACC = '91,139,255';
-  var OK = '52,211,153', BAD = '255,93,93';
-
-  if (video) {
-    video.addEventListener('canplay', function () {
-      if (reduce) video.pause();
-      bg.classList.add('has-video'); running = false;
-    });
-  }
-
-  function theme() {
-    var v = getComputedStyle(document.documentElement).getPropertyValue('--bg').trim().toLowerCase();
-    dark = (v !== '#ffffff' && v !== '#fff');
-    ACC = dark ? '91,139,255' : '37,84,232';
-  }
-  function rnd(a, b) { return a + Math.random() * (b - a); }
-  function ip() { return '10.0.' + Math.floor(rnd(0, 32)) + '.' + Math.floor(rnd(2, 250)); }
-
-  function build() {
-    var r = cv.getBoundingClientRect(), d = Math.min(window.devicePixelRatio || 1, 2);
-    W = r.width; H = r.height; cv.width = W * d; cv.height = H * d;
-    ctx.setTransform(d, 0, 0, d, 0, 0);
-
-    var n = Math.max(28, Math.min(maxNodes || 120, Math.round(W * H / 11000)));
-    nodes = [];
-    for (var i = 0; i < n; i++) {
-      var q = Math.random(), type = q < .10 ? 'server' : q < .18 ? 'shield' : 'device';
-      nodes.push({
-        hx: rnd(10, W - 10), hy: rnd(10, H - 10), x: 0, y: 0,
-        ax: rnd(.2, .6), ay: rnd(.2, .6), ph: rnd(0, 6.28), amp: rnd(3, 9),
-        type: type, vuln: Math.random() < .10, flash: 0, label: ip(),
-        showLabel: type !== 'device' || Math.random() < .12, timer: rnd(6, 20)
-      });
-    }
-    edges = [];
-    var seen = {};
-    for (i = 0; i < n; i++) {
-      var ds = [];
-      for (var j = 0; j < n; j++) if (j !== i) {
-        var dx = nodes[i].hx - nodes[j].hx, dy = nodes[i].hy - nodes[j].hy;
-        ds.push({ j: j, d: dx * dx + dy * dy });
-      }
-      ds.sort(function (a, b) { return a.d - b.d; });
-      var k = nodes[i].type === 'device' ? 2 : 4;
-      for (var m = 0; m < k; m++) {
-        var o = ds[m]; if (!o || o.d > 190 * 190) continue;
-        var key = Math.min(i, o.j) + '-' + Math.max(i, o.j);
-        if (!seen[key]) { seen[key] = 1; edges.push([i, o.j]); }
-      }
-    }
-    packets = [];
-    var np = Math.min(40, Math.round(edges.length / 3));
-    for (i = 0; i < np; i++) packets.push({ e: Math.floor(Math.random() * edges.length), t: Math.random(), sp: rnd(.004, .012), dir: Math.random() < .5 ? 1 : -1 });
-
-    cols = [];
-    for (var x = 8; x < W; x += 30) cols.push({ x: x, y: rnd(-H, H), sp: rnd(.4, 1.3), len: Math.floor(rnd(5, 11)) });
-  }
-
-  function pos(time) {
-    for (var i = 0; i < nodes.length; i++) {
-      var n = nodes[i];
-      n.x = n.hx + Math.sin(time * n.ax + n.ph) * n.amp;
-      n.y = n.hy + Math.cos(time * n.ay + n.ph) * n.amp;
-    }
-  }
-
-  function hex(x, y, r) {
-    ctx.beginPath();
-    for (var i = 0; i < 6; i++) {
-      var a = Math.PI / 3 * i + Math.PI / 6;
-      ctx[i ? 'lineTo' : 'moveTo'](x + Math.cos(a) * r, y + Math.sin(a) * r);
-    }
-    ctx.closePath();
-  }
-
-  function draw(now) {
-    var time = reduce ? 4 : (now - t0) / 1000;
-    if (frame++ % 45 === 0) theme();
-    ctx.clearRect(0, 0, W, H);
-    pos(time);
-
-    /* lluvia hexadecimal muy tenue */
-    ctx.font = '11px "Courier New", monospace';
-    ctx.textBaseline = 'top';
-    var chars = '01ABCDEF';
-    for (var c = 0; c < cols.length; c++) {
-      var col = cols[c];
-      if (!reduce) { col.y += col.sp; if (col.y - col.len * 13 > H) { col.y = -20; col.sp = rnd(.4, 1.3); } }
-      for (var k = 0; k < col.len; k++) {
-        var a = (1 - k / col.len) * (dark ? .16 : .10);
-        ctx.fillStyle = 'rgba(' + ACC + ',' + a + ')';
-        ctx.fillText(chars[(c * 7 + k * 3 + Math.floor(col.y / 13)) % chars.length], col.x, col.y - k * 13);
-      }
-    }
-
-    /* enlaces */
-    ctx.lineWidth = 1;
-    for (var e = 0; e < edges.length; e++) {
-      var A = nodes[edges[e][0]], B = nodes[edges[e][1]];
-      ctx.strokeStyle = 'rgba(' + ACC + ',' + (dark ? .30 : .26) + ')';
-      ctx.beginPath(); ctx.moveTo(A.x, A.y); ctx.lineTo(B.x, B.y); ctx.stroke();
-    }
-
-    /* paquetes de datos con estela */
-    for (var p = 0; p < packets.length; p++) {
-      var pk = packets[p], ed = edges[pk.e]; if (!ed) continue;
-      if (!reduce) pk.t += pk.sp;
-      if (pk.t > 1) { pk.t = 0; pk.e = Math.floor(Math.random() * edges.length); pk.dir = Math.random() < .5 ? 1 : -1; continue; }
-      var P = nodes[ed[pk.dir > 0 ? 0 : 1]], Q = nodes[ed[pk.dir > 0 ? 1 : 0]];
-      var px = P.x + (Q.x - P.x) * pk.t, py = P.y + (Q.y - P.y) * pk.t;
-      var t2 = Math.max(0, pk.t - .12), tx = P.x + (Q.x - P.x) * t2, ty = P.y + (Q.y - P.y) * t2;
-      var lg = ctx.createLinearGradient(tx, ty, px, py);
-      lg.addColorStop(0, 'rgba(' + ACC + ',0)'); lg.addColorStop(1, 'rgba(' + ACC + ',.95)');
-      ctx.strokeStyle = lg; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(tx, ty); ctx.lineTo(px, py); ctx.stroke();
-      ctx.fillStyle = dark ? '#cfe0ff' : '#173aad'; ctx.beginPath(); ctx.arc(px, py, 2, 0, 6.283); ctx.fill();
-    }
-
-    /* enlaces al cursor */
-    if (mouse.x > -500) {
-      for (var i = 0; i < nodes.length; i++) {
-        var dx = nodes[i].x - mouse.x, dy = nodes[i].y - mouse.y, dd = Math.sqrt(dx * dx + dy * dy);
-        if (dd < 170) {
-          ctx.strokeStyle = 'rgba(' + ACC + ',' + (.6 * (1 - dd / 170)) + ')';
-          ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(mouse.x, mouse.y); ctx.lineTo(nodes[i].x, nodes[i].y); ctx.stroke();
-        }
-      }
-    }
-
-    /* nodos */
-    ctx.font = '10px "Courier New", monospace'; ctx.textBaseline = 'middle';
-    for (i = 0; i < nodes.length; i++) {
-      var n = nodes[i];
-      if (!reduce) {
-        n.timer -= 1 / 60;
-        if (n.timer < 0) {
-          if (n.vuln) { n.vuln = false; n.flash = 1; n.timer = rnd(10, 25); }
-          else { n.vuln = Math.random() < .5; n.timer = rnd(8, 22); }
-        }
-        if (n.flash > 0) n.flash -= .006;
-      }
-      var col2 = n.vuln ? BAD : ACC, size = n.type === 'device' ? 3.2 : 7;
-      var glow = ctx.createRadialGradient(n.x, n.y, 0, n.x, n.y, size * 3.2);
-      glow.addColorStop(0, 'rgba(' + (n.flash > 0 ? OK : col2) + ',' + (n.type === 'device' ? .35 : .5) + ')');
-      glow.addColorStop(1, 'rgba(' + col2 + ',0)');
-      ctx.fillStyle = glow; ctx.beginPath(); ctx.arc(n.x, n.y, size * 3.2, 0, 6.283); ctx.fill();
-
-      ctx.lineWidth = 1.4;
-      ctx.strokeStyle = 'rgba(' + (n.flash > 0 ? OK : col2) + ',.95)';
-      ctx.fillStyle = dark ? 'rgba(10,15,28,.85)' : 'rgba(255,255,255,.9)';
-      if (n.type === 'server') {
-        ctx.beginPath(); ctx.rect(n.x - 6, n.y - 6, 12, 12); ctx.fill(); ctx.stroke();
-        ctx.beginPath(); ctx.moveTo(n.x - 3.5, n.y - 1.8); ctx.lineTo(n.x + 3.5, n.y - 1.8); ctx.moveTo(n.x - 3.5, n.y + 2); ctx.lineTo(n.x + 3.5, n.y + 2); ctx.stroke();
-      } else if (n.type === 'shield') {
-        hex(n.x, n.y, 8); ctx.fill(); ctx.stroke();
-        ctx.beginPath(); ctx.arc(n.x, n.y, 2, 0, 6.283); ctx.fillStyle = 'rgba(' + (n.flash > 0 ? OK : col2) + ',.95)'; ctx.fill();
-      } else {
-        ctx.beginPath(); ctx.arc(n.x, n.y, 3.2, 0, 6.283); ctx.fillStyle = 'rgba(' + (n.flash > 0 ? OK : col2) + ',.95)'; ctx.fill();
-      }
-      if (n.showLabel || n.vuln || n.flash > 0) {
-        var txt = n.label;
-        ctx.fillStyle = 'rgba(' + (n.vuln ? BAD : n.flash > 0 ? OK : ACC) + ',' + (n.vuln || n.flash > 0 ? .9 : .7) + ')';
-        ctx.fillText(txt, n.x + 12, n.y - 11);
-      }
-    }
-
-    if (running && visible && !reduce) requestAnimationFrame(draw);
-  }
-
-  function start() { if (running && visible && !reduce) requestAnimationFrame(draw); }
-  hero.addEventListener('mousemove', function (ev) { var r = cv.getBoundingClientRect(); mouse.x = ev.clientX - r.left; mouse.y = ev.clientY - r.top; });
-  hero.addEventListener('mouseleave', function () { mouse.x = mouse.y = -999; });
-  if ('IntersectionObserver' in window) {
-    new IntersectionObserver(function (en) { visible = en[0].isIntersecting; if (visible) start(); }).observe(hero);
-  }
-  theme(); build(); draw(performance.now()); start();
-  window.addEventListener('resize', function () { build(); if (reduce) draw(performance.now()); });
-}
-initNet(document.getElementById('top'), document.getElementById('heroBg'), document.getElementById('heroCanvas'), document.getElementById('heroVideo'), 120);
-
+/* Fondos animados de IA */
+AIBG.start('neural', document.getElementById('top'), document.getElementById('heroCanvas'));
 var pSec = document.getElementById('productos');
-initNet(pSec, pSec.querySelector('.products-bg'), document.getElementById('productsCanvas'), null, 220);
+AIBG.start('embed', pSec, document.getElementById('productsCanvas'), { max: 260 });
+
 
 (function () {
   var header = document.querySelector('header'), b = document.querySelector('.nav-burger'), nav = document.getElementById('navLinks');
@@ -2111,36 +1827,11 @@ initNet(pSec, pSec.querySelector('.products-bg'), document.getElementById('produ
   var card = document.querySelector('.hero-report');
   if (!card) return;
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var R = [
-    ['Análisis web', 58, 61, 49, 15, [['crit','Inyección SQL en el formulario de acceso'],['high','Sesiones sin caducidad configurada'],['med','Cabeceras de seguridad ausentes'],['low','Versión del servidor visible']], ['ISO 27001','ENS']],
-    ['Red interna', 66, 74, 60, 11, [['high','Segmentación de red insuficiente'],['high','Protocolos obsoletos habilitados'],['med','Equipos sin agente de seguridad'],['low','Inventario de activos desactualizado']], ['ENS','ISO 27001']],
-    ['Cloud', 71, 80, 66, 9, [['crit','Almacenamiento público sin cifrar'],['high','Permisos de administrador excesivos'],['med','Registros de actividad sin retención'],['low','Etiquetado de recursos incompleto']], ['ISO 27001','RGPD']],
-    ['Wi-Fi corporativa', 63, 68, 55, 8, [['high','Red de invitados sin aislar'],['med','Clave compartida entre empleados'],['med','Puntos de acceso no autorizados'],['low','Rotación de claves pendiente']], ['ENS','NIS2']],
-    ['Ingeniería social', 54, 59, 47, 10, [['crit','Credenciales introducidas en phishing simulado'],['high','Correos falsos sin filtrar'],['med','Formación de concienciación desfasada'],['low','Canal de reporte poco conocido']], ['RGPD','NIS2']],
-    ['ISO 27001', 77, 84, 70, 7, [['med','Análisis de riesgos sin actualizar'],['med','Revisión de accesos incompleta'],['low','Registro de incidentes parcial'],['low','Objetivos de seguridad sin medir']], ['ISO 27001','NIS2']],
-    ['NIS2', 69, 72, 58, 13, [['high','Notificación de incidentes sin proceso'],['high','Riesgo de proveedores sin evaluar'],['med','Medidas de continuidad sin probar'],['low','Responsables sin formalizar']], ['NIS2','DORA']],
-    ['Puestos de trabajo', 74, 79, 71, 8, [['high','Discos de portátiles sin cifrar'],['med','Parches de sistema pendientes'],['med','Antivirus con firmas obsoletas'],['low','Puertos USB sin restricción']], ['ENS','ISO 27001']],
-    ['Copias y continuidad', 61, 66, 52, 10, [['crit','Copias de seguridad sin verificar'],['high','Sin copia fuera de la red principal'],['med','Plan de recuperación sin probar'],['low','Retención de copias sin documentar']], ['DORA','NIS2']],
-    ['Correo corporativo', 68, 73, 62, 9, [['high','SPF y DMARC mal configurados'],['high','Reenvío automático sin control'],['med','Adjuntos peligrosos sin bloquear'],['low','Cifrado en tránsito no forzado']], ['RGPD','ENS']],
-    ['App móvil', 65, 70, 57, 12, [['crit','Claves de API incrustadas en la app'],['med','Sin fijación de certificado'],['med','Permisos innecesarios solicitados'],['low','Registros de depuración activos']], ['RGPD','ISO 27001']],
-    ['Perímetro externo', 59, 63, 54, 14, [['crit','Acceso remoto sin doble factor'],['high','Servicios expuestos a internet'],['med','Certificados próximos a caducar'],['low','Banners de servicio visibles']], ['NIS2','ENS']],
-    ['Proveedores TIC', 57, 62, 50, 9, [['high','Contratos sin cláusulas de seguridad'],['high','Riesgo de terceros sin evaluar'],['med','Sin inventario de proveedores críticos'],['low','Revisión anual pendiente']], ['DORA','NIS2']],
-    ['Registro de tratamientos', 70, 74, 63, 8, [['high','Sin DPIA en tratamientos de alto riesgo'],['med','Registro de actividades incompleto'],['med','Plazos de supresión sin definir'],['low','Cláusulas informativas desactualizadas']], ['RGPD','ENS']],
-    ['Gestión de accesos', 64, 69, 58, 10, [['high','Cuentas privilegiadas sin revisar'],['med','Accesos de ex empleados activos'],['med','Sin MFA en servicios internos'],['low','Caducidad de contraseñas inconsistente']], ['ISO 27001','ENS']],
-    ['Chatbot de atención', 58, 61, 49, 15, [['crit','Datos personales sin DPIA'],['high','Sin filtro de prompt injection'],['med','Logs de conversación sin retención'],['low','Aviso de IA al usuario incompleto']], ['AI Act','RGPD']],
-    ['Asistente de RRHH', 52, 55, 44, 12, [['crit','Evaluación automatizada sin supervisión humana'],['high','Sesgos no evaluados'],['med','Proveedor de modelo sin contrato de datos'],['low','Registro de sistemas incompleto']], ['AI Act','RGPD']],
-    ['Copilot de desarrollo', 66, 70, 60, 9, [['high','Código con secretos en prompts'],['med','Herramientas de terceros sin aprobar'],['med','Acceso a repositorios sin mínimo privilegio'],['low','Revisión de salida no documentada']], ['ISO 42001','ISO 27001']],
-    ['RAG sobre documentos', 63, 68, 55, 10, [['high','Acceso a documentos sin control por usuario'],['high','Fuga de datos entre departamentos'],['med','Índice vectorial sin cifrar'],['low','Fuentes no citadas']], ['ISO 42001','ISO 27001']],
-    ['Agente con herramientas', 47, 52, 40, 14, [['crit','Agente con permisos de escritura sin límites'],['high','Llamadas a API sin confirmación humana'],['med','Claves de API en configuración'],['low','Trazas de ejecución incompletas']], ['ISO 42001','AI Act']],
-    ['Shadow AI', 54, 59, 47, 11, [['crit','Datos de clientes en herramientas gratuitas'],['high','Sin inventario de uso de IA'],['med','Sin política de uso aprobada'],['low','Formación en IA no realizada']], ['AI Act','ISO 42001']],
-    ['Sistema de scoring', 61, 66, 52, 8, [['high','Sin clasificación AI Act documentada'],['high','Sin evaluación de impacto (FRIA)'],['med','Métricas de sesgo desactualizadas'],['low','Documentación técnica parcial']], ['AI Act','ISO 42001']]
-  ];
-  var SEV = { crit: 'Crítica', high: 'Alta', med: 'Media', low: 'Baja' };
+  var R = [["Asistente en Microsoft 365", 60, "h/mes", "Horas ahorradas al mes", "Amortización estimada: 5 meses", [["IA", "Microsoft 365 Copilot"], ["Licencias", "15 de 40 usuarios"], ["Conecta", "Teams, Outlook y SharePoint"], ["Soporte", "Revisión trimestral"]], [["Adopción", 80], ["En local", 0]]], ["Revisión de licencias", 31, "%", "Menos gasto en licencias", "18 licencias sin uso recuperadas", [["Revisa", "Copilot, Gemini y ChatGPT"], ["Detecta", "Suscripciones duplicadas"], ["Ajusta", "Planes por perfil"], ["Soporte", "Informe mensual de costes"]], [["En uso", 94], ["Con alertas", 100]]], ["Gemini en Google Workspace", 48, "h/mes", "Horas ahorradas al mes", "Amortización estimada: 4 meses", [["IA", "Gemini para Workspace"], ["Licencias", "12 de 30 usuarios"], ["Conecta", "Gmail, Drive y Apps Script"], ["Soporte", "Formación y seguimiento"]], [["Adopción", 75], ["En local", 0]]], ["Modelos más eficientes", 58, "%", "Menos coste de API al mes", "Misma calidad en las tareas medidas", [["Antes", "Modelo grande para todo"], ["Ahora", "Pequeño para lo sencillo"], ["Ahorra", "Caché y menos tokens"], ["Soporte", "Preguntas de control"]], [["Modelo ligero", 72], ["Calidad", 100]]], ["Chatbot de documentación", 45, "h/mes", "Horas ahorradas al mes", "Amortización estimada: 7 meses", [["IA", "gpt-oss 20B en local"], ["Equipo", "Servidor con 1 GPU de 24 GB"], ["Conecta", "SharePoint y wiki interna"], ["Soporte", "Mantenimiento mensual"]], [["En local", 100], ["Uso de GPU", 46]]], ["Tickets de IT", 38, "h/mes", "Horas ahorradas al mes", "Amortización estimada: 6 meses", [["IA", "Qwen 14B en local"], ["Equipo", "Estación con 1 GPU"], ["Conecta", "GLPI y Active Directory"], ["Soporte", "Mantenimiento mensual"]], [["En local", 100], ["Uso de GPU", 31]]], ["Preguntas al ERP", 52, "h/mes", "Horas ahorradas al mes", "Amortización estimada: 9 meses", [["IA", "Llama 70B cuantizado"], ["Equipo", "Servidor con 2 GPU de 48 GB"], ["Conecta", "ERP en SQL Server vía MCP"], ["Soporte", "Monitorización 24/7"]], [["En local", 100], ["Uso de GPU", 64]]], ["Facturas y albaranes", 70, "h/mes", "Horas ahorradas al mes", "Amortización estimada: 4 meses", [["IA", "Mistral Small y OCR"], ["Equipo", "Servidor con 1 GPU"], ["Conecta", "Correo y ERP"], ["Soporte", "Mantenimiento mensual"]], [["En local", 100], ["Automatizado", 85]]], ["Agentes de compras", 64, "h/mes", "Horas ahorradas al mes", "Amortización estimada: 9 meses", [["IA", "Claude y agentes coordinados"], ["Equipo", "Servidor de orquestación"], ["Conecta", "ERP, correo y proveedores"], ["Soporte", "Trazas y alertas"]], [["Automatizado", 75], ["En local", 40]]]];
   var q = function (sel) { return card.querySelector(sel); };
   var lis = card.querySelectorAll('.rp-list li');
   var comp = card.querySelectorAll('.rp-comp > div');
-  var order = [], last = -1;
-
+  var order = [], last = 0;
   function next() {
     if (!order.length) {
       order = R.map(function (_, i) { return i; });
@@ -2150,30 +1841,26 @@ initNet(pSec, pSec.querySelector('.products-bg'), document.getElementById('produ
     last = order.pop();
     return R[last];
   }
-
   function render(r) {
-    var sc = r[1], lvl = sc >= 80 ? 'low' : sc >= 60 ? 'med' : sc >= 40 ? 'high' : 'crit';
-    var txt = { low: 'bajo', med: 'medio', high: 'alto', crit: 'crítico' }[lvl];
-    card.classList.remove('r-low', 'r-med', 'r-high', 'r-crit'); card.classList.add('r-' + lvl);
     q('.rp-tag').textContent = r[0];
-    q('.rp-arc').style.setProperty('--off', 100 - sc);
-    q('.rp-score-num strong').textContent = sc;
-    q('.rp-score-txt b').textContent = 'Nivel de riesgo: ' + txt;
-    q('.rp-score-txt span').textContent = r[4] + ' acciones priorizadas';
+    q('.rp-arc').style.setProperty('--off', 100 - Math.min(100, r[1]));
+    q('.rp-score-num strong').textContent = r[1];
+    q('.rp-score-num span').textContent = r[2];
+    q('.rp-score-txt b').textContent = r[3];
+    q('.rp-score-txt span').textContent = r[4];
     r[5].forEach(function (f, i) {
-      var tag = lis[i].querySelector('i'); tag.className = 'sev s-' + f[0]; tag.textContent = SEV[f[0]];
+      lis[i].querySelector('i').textContent = f[0];
       lis[i].querySelector('span').textContent = f[1];
     });
-    [r[2], r[3]].forEach(function (v, i) {
-      comp[i].querySelector('em').style.setProperty('--w', v + '%');
-      comp[i].querySelector('label').textContent = r[6][i];
-      comp[i].querySelector('b').textContent = v + '%';
+    r[6].forEach(function (b, i) {
+      comp[i].querySelector('label').textContent = b[0];
+      comp[i].querySelector('em').style.setProperty('--w', b[1] + '%');
+      comp[i].querySelector('b').textContent = b[1] + '%';
     });
   }
-
-  function show(animate) {
+  function show() {
     var r = next();
-    if (!animate || reduce) { render(r); return; }
+    if (reduce) { render(r); return; }
     card.classList.add('swap');
     setTimeout(function () {
       card.classList.remove('run');
@@ -2183,10 +1870,10 @@ initNet(pSec, pSec.querySelector('.products-bg'), document.getElementById('produ
       card.classList.add('run');
     }, 380);
   }
-
-  show(false);
-  setInterval(function () { if (!document.hidden) show(true); }, 7000);
+  render(R[0]);
+  setInterval(function () { if (!document.hidden) show(); }, 7000);
 })();
 </script>
+  <script src="js/chatbot.js" defer></script>
 </body>
 </html>
