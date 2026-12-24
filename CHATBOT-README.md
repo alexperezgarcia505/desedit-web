@@ -49,3 +49,14 @@ No expongas Ollama directamente. Funnel debe apuntar al backend FastAPI, no al p
 ## Prueba rápida
 Desde un equipo externo, abre la web, pulsa «Habla con la IA» y envía un mensaje.
 Si aparece un error CORS, corrige `allow_origins` en FastAPI. Si aparece HTTP 422, el esquema del endpoint no coincide con el JSON enviado y habrá que adaptar `js/chatbot.js` al modelo Pydantic real.
+
+
+## Mejoras de interfaz y móvil
+La versión revisada de `js/chatbot.js` mantiene el mismo contrato de API y añade:
+- Tema claro/oscuro automático según `data-theme` del documento o, si no existe, la preferencia del sistema. Reacciona también a cambios de tema mientras la página está abierta.
+- Colores independientes para fondo, mensajes, texto, bordes y controles para mantener contraste en ambos temas.
+- Panel a pantalla completa en móvil, con áreas seguras (notch), altura dinámica mediante `visualViewport` y adaptación cuando aparece el teclado.
+- Botones táctiles más grandes, entrada a 16 px para evitar zoom automático en iOS, mensajes con mejor lectura y sugerencias más claras.
+- Mejoras de accesibilidad: diálogo etiquetado, estado de carga anunciado y foco visible.
+
+La API, el identificador de sesión y el formato de historial se conservan. La interfaz se ha validado sintácticamente con Node.js; la conexión real requiere probar el endpoint desde el dominio publicado y verificar CORS.

@@ -7,6 +7,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>desedit — Cybersecurity and compliance, including AI</title>
+<meta name="description" content="Cybersecurity, compliance and practical AI services for businesses: audits, risk management, secure automation and tailored implementation.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -1171,6 +1172,9 @@
     .sp-tabs a { padding: 13px 9px 11px; font-size: 13px; }
   }
 .lang-switch{display:inline-flex;align-items:center;gap:4px;margin-left:10px;font:600 12px/1 Inter,system-ui,sans-serif;letter-spacing:.06em}.lang-switch a{color:#8ea0c4;text-decoration:none;padding:7px 9px;border:1px solid rgba(91,139,255,.3);border-radius:8px;transition:color .2s,border-color .2s}.lang-switch a:hover{color:#fff;border-color:#5b8bff}.lang-switch a[aria-current="true"]{color:#fff;background:rgba(91,139,255,.18);border-color:#5b8bff}</style>
+<link rel="stylesheet" href="../css/refresh.css?v=8">
+<link rel="stylesheet" href="../css/tema-ia.css">
+<script src="../js/fondos-ia.js?v=6"></script>
 </head>
 <body>
 
@@ -1250,10 +1254,7 @@
 <section class="hero" id="top">
   <div class="hero-bg" id="heroBg" aria-hidden="true">
     <canvas id="heroCanvas"></canvas>
-    <video id="heroVideo" autoplay muted loop playsinline preload="auto">
-      <source src="video/cyber-bg.mp4" type="video/mp4">
-    </video>
-  </div>
+</div>
   <div class="wrap hero-grid">
     <div>
       <a class="logo hero-logo" href="#top" aria-label="desedit">
@@ -2030,7 +2031,7 @@ function initNet(hero, bg, cv, video, maxNodes) {
   theme(); build(); draw(performance.now()); start();
   window.addEventListener('resize', function () { build(); if (reduce) draw(performance.now()); });
 }
-initNet(document.getElementById('top'), document.getElementById('heroBg'), document.getElementById('heroCanvas'), document.getElementById('heroVideo'), 120);
+initNet(document.getElementById('top'), document.getElementById('heroBg'), document.getElementById('heroCanvas'), null, 120);
 
 var pSec = document.getElementById('productos');
 initNet(pSec, pSec.querySelector('.products-bg'), document.getElementById('productsCanvas'), null, 220);

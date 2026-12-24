@@ -1,0 +1,44 @@
+/* desedit · tema unificado con el chatbot. Cargar en último lugar. */
+:root{--de-grad:linear-gradient(125deg,#2868f5,#5949e8 70%,#7554e9)}
+.hero,.sp-hero,#productos{--bg:#f4f7ff;--bg-alt:#eaf0ff;--card-bg:#ffffffc7;--border:#748fbe40;--text-primary:#17243c;--text-secondary:#4d5d7a;--accent:#2554e8;--accent-dark:#173aad;--de-head:#f8fbffd9}
+:root{--de-head:#f8fbffd9;--de-ink:#17243c;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--de-head:#070f22db;--de-ink:#f0f5ff;color-scheme:dark}
+ :root:not([data-theme="light"]) :is(.hero,.sp-hero,#productos){--bg:#070f22;--bg-alt:#0a1831;--card-bg:#132545c2;--border:#84a6e038;--text-primary:#f0f5ff;--text-secondary:#aabbd8;--accent:#7ca5ff;--accent-dark:#9bb8ff}}
+:root[data-theme="dark"]{--de-head:#070f22db;--de-ink:#f0f5ff;color-scheme:dark}
+:root[data-theme="dark"] :is(.hero,.sp-hero,#productos){--bg:#070f22;--bg-alt:#0a1831;--card-bg:#132545c2;--border:#84a6e038;--text-primary:#f0f5ff;--text-secondary:#aabbd8;--accent:#7ca5ff;--accent-dark:#9bb8ff}
+
+/* un solo fondo por sección: fuera las capas superpuestas */
+.hero,.sp-hero,#productos{background:var(--bg)!important;color:var(--text-primary);position:relative;overflow:hidden;isolation:isolate}
+.hero::before,.hero::after,.sp-hero::before,.sp-hero::after,#servicios::before,#productos::before,#productos::after,#mantenimiento::before,.hero-bg::after,.sp-bg::after,.products-bg::after{content:none!important}
+.hero-bg,.sp-bg,.products-bg{position:absolute!important;inset:0;z-index:0!important;pointer-events:none}
+.hero-bg video{display:none!important}
+.hero-bg canvas,.sp-bg canvas,.products-bg canvas,#productsCanvas,#spCanvas{display:block!important;position:absolute;inset:0;width:100%!important;height:100%!important;opacity:1!important}
+.hero>.wrap,.sp-hero>.wrap,#productos>.wrap{position:relative;z-index:1}
+.hero h1,.sp-hero h1,.products-heading h2,#productos h3{color:var(--text-primary)!important}
+.hero p,.sp-hero p,.products-heading>p{color:var(--text-secondary)!important}
+
+/* cristal y degradado del chatbot */
+.sp-facts,.product-category,.sp-lead+.sp-card{background:var(--card-bg)!important;border:1px solid var(--border)!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.hero-report{--text-primary:#f0f5ff;--text-secondary:#aabbd8;--accent:#7ca5ff;--border:#84a6e038;color:#f0f5ff;box-shadow:0 30px 80px #06112c45,0 0 38px #315ff426!important}
+.btn-primary{background:var(--de-grad)!important;color:#fff!important;box-shadow:0 8px 22px #315ff440}
+
+/* cabecera clara u oscura */
+header{background:var(--de-head)!important;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid #748fbe33!important}
+header .hdr-logo,header .nav-links>a,header .nav-links>.nav-item>a,header .nav-dropdown-toggle{color:var(--de-ink)!important}
+header .hdr-logo b{color:#315ff4}
+header .nav-burger span{background:var(--de-ink)!important}
+@media(max-width:900px){header.menu-open .nav-links{background:var(--de-head)}}
+
+.de-theme{position:fixed;left:max(18px,env(safe-area-inset-left));bottom:max(22px,env(safe-area-inset-bottom));z-index:9000;width:46px;height:46px;border-radius:50%;border:1px solid #ffffff55;background:var(--de-grad);color:#fff;font-size:20px;cursor:pointer;box-shadow:0 8px 24px #10245a45}
+
+/* contraste en modo luminoso: logotipo, botón secundario y ventajas */
+.hero>.wrap>div:not(.hero-report) :is(h1,h2,h3,h4,strong,b,[class*="logo"],[class*="logo"] span,[class*="brand"],[class*="brand"] span),.sp-hero .sp-tags *{color:var(--text-primary)!important;-webkit-text-fill-color:currentColor!important}
+.hero>.wrap>div:not(.hero-report) :is([class*="logo"],[class*="brand"]) :is(b,em){color:var(--accent)!important}
+:is(.hero,.sp-hero) .btn-ghost{color:var(--text-primary)!important;border:1px solid var(--border)!important;background:var(--card-bg)!important}
+.hero .hero-highlight *{color:var(--text-primary)!important}
+.hero .hero-highlight svg{color:var(--accent)!important}
+.hero .logo-word{color:var(--text-primary)!important;-webkit-text-fill-color:var(--text-primary)!important;background:none!important}
+.hero .logo-word :is(b,span,em){color:var(--accent)!important;-webkit-text-fill-color:var(--accent)!important}
+
+/* el fondo a plena intensidad, sin atenuaciones heredadas */
+.hero .hero-bg,.sp-hero :is(.hero-bg,.sp-bg),#productos .hero-bg,.hero-bg canvas,.sp-bg canvas,#heroCanvas,#spCanvas,#productsCanvas{opacity:1!important;filter:none!important;-webkit-mask-image:none!important;mask-image:none!important;mix-blend-mode:normal!important;visibility:visible!important}

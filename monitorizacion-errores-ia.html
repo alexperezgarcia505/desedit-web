@@ -1370,6 +1370,9 @@
   @media (max-width: 900px) { #menu-chat .nav-dropdown, #menu-mant .nav-dropdown, #menu-costes .nav-dropdown { left: auto; right: auto; } }
   @media (max-width: 700px) { .sp-foot-grid { grid-template-columns: 1fr; } }
 </style>
+<link rel="stylesheet" href="css/refresh.css?v=8">
+<link rel="stylesheet" href="css/tema-ia.css">
+<script src="js/fondos-ia.js?v=6"></script>
 </head>
 
 <body class="sp-body">
@@ -1608,7 +1611,6 @@
   window.addEventListener('scroll', upd, { passive: true }); upd();
 })();
 </script>
-<script src="js/fondos-ia.js"></script>
 <script>
 (function () {
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1636,6 +1638,6 @@
   if (hero && cv && window.AIBG) AIBG.start(hero.getAttribute('data-bg'), hero, cv);
 })();
 </script>
-  <script src="js/chatbot.js" defer></script>
+  <script src="js/chatbot.js?v=3" defer></script>
 </body>
 </html>
